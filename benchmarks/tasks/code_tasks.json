@@ -1,0 +1,72 @@
+[
+  {
+    "id": "code_01",
+    "name": "merge_intervals_with_gaps",
+    "prompt": "Write a Python function `merge_intervals(intervals: list[tuple[int, int]], max_gap: int = 0) -> list[tuple[int, int]]` that merges intervals `[start, end]` whenever they overlap or the gap between them (`next_start - curr_end`) is `<= max_gap`. Return sorted merged tuples. Output only valid Python code inside a ```python``` block.",
+    "tests": "assert merge_intervals([]) == []\nassert merge_intervals([(5, 7), (1, 3), (2, 4)]) == [(1, 4), (5, 7)]\nassert merge_intervals([(5, 7), (1, 3), (2, 4)], max_gap=1) == [(1, 7)]\nassert merge_intervals([(1, 2), (4, 5), (8, 9)], max_gap=2) == [(1, 5), (8, 9)]\nassert merge_intervals([(1, 10), (2, 3), (4, 5)], max_gap=0) == [(1, 10)]"
+  },
+  {
+    "id": "code_02",
+    "name": "lru_cache_ttl",
+    "prompt": "Implement a Python class `LRUCache` with `__init__(self, capacity: int)`, `get(self, key: int) -> int` (returns -1 if missing), and `put(self, key: int, value: int) -> None` in O(1) time. If capacity <= 0, `put` is a no-op and `get` always returns -1. Output only valid Python code inside a ```python``` block.",
+    "tests": "c = LRUCache(2)\nc.put(1, 10)\nc.put(2, 20)\nassert c.get(1) == 10\nc.put(3, 30)\nassert c.get(2) == -1\nc.put(1, 15)\nc.put(4, 40)\nassert c.get(3) == -1\nassert c.get(1) == 15\nassert c.get(4) == 40\nz = LRUCache(0)\nz.put(1, 1)\nassert z.get(1) == -1"
+  },
+  {
+    "id": "code_03",
+    "name": "topo_sort_lex",
+    "prompt": "Write a Python function `lex_topo_sort(num_nodes: int, edges: list[tuple[int, int]]) -> list[int]` for nodes `0..num_nodes-1` where `(u, v)` means `u` must come before `v`. Return the lexicographically smallest valid topological ordering, or `[]` if a cycle exists. Handle duplicate edges cleanly. Output only valid Python code inside a ```python``` block.",
+    "tests": "assert lex_topo_sort(4, [(2, 3), (1, 3), (0, 2)]) == [0, 1, 2, 3]\nassert lex_topo_sort(3, [(0, 1), (1, 2), (2, 0)]) == []\nassert lex_topo_sort(3, [(2, 0), (2, 0), (1, 0)]) == [1, 2, 0]\nassert lex_topo_sort(1, []) == [0]\nassert lex_topo_sort(4, [(3, 2), (2, 1), (1, 0)]) == [3, 2, 1, 0]"
+  },
+  {
+    "id": "code_04",
+    "name": "wildcard_match",
+    "prompt": "Write a Python function `is_match(s: str, p: str) -> bool` supporting `?` (matches any single character) and `*` (matches any sequence of 0 or more characters) without using `re` or `fnmatch`. Must handle consecutive `*` and long inputs efficiently (no exponential backtracking). Output only valid Python code inside a ```python``` block.",
+    "tests": "assert is_match('aa', 'a') is False\nassert is_match('aa', '*') is True\nassert is_match('cb', '?a') is False\nassert is_match('adceb', '*a*b') is True\nassert is_match('acdcb', 'a*c?b') is False\nassert is_match('a'*200 + 'b', '*a*a*a*a*c') is False\nassert is_match('', '***') is True"
+  },
+  {
+    "id": "code_05",
+    "name": "rle_nested_decode",
+    "prompt": "Write a Python function `decode_string(s: str) -> str` that decodes nested run-length encoded strings like `'3[a2[c]]'` -> `'accaccacc'` and `'2[ab]3[cd]ef'` -> `'ababcdcdef'`. Multi-digit counts like `12[a]` must be supported. Output only valid Python code inside a ```python``` block.",
+    "tests": "assert decode_string('3[a]2[bc]') == 'aaabcbc'\nassert decode_string('3[a2[c]]') == 'accaccacc'\nassert decode_string('2[abc]3[cd]ef') == 'abcabccdcdcdef'\nassert decode_string('10[x]') == 'xxxxxxxxxx'\nassert decode_string('a0[b]c') == 'ac'"
+  },
+  {
+    "id": "code_06",
+    "name": "sliding_window_max",
+    "prompt": "Write an O(n) Python function `max_sliding_window(nums: list[int], k: int) -> list[int]` returning the maximum of each contiguous subarray of size `k`. Return `[]` if `nums` is empty or `k <= 0` or `k > len(nums)`. Output only valid Python code inside a ```python``` block.",
+    "tests": "assert max_sliding_window([1,3,-1,-3,5,3,6,7], 3) == [3,3,5,5,6,7]\nassert max_sliding_window([1], 1) == [1]\nassert max_sliding_window([9,8,7,6], 2) == [9,8,7]\nassert max_sliding_window([1,2], 3) == []\nassert max_sliding_window([], 1) == []"
+  },
+  {
+    "id": "code_07",
+    "name": "json_path_query",
+    "prompt": "Write a Python function `query_path(data, path: str, default=None)` that navigates nested dicts and lists using dot-separated keys and integer list indices (including negative indices), e.g., `'users.1.tags.-1'`. If any key or index is invalid/out of bounds or intermediate value is wrong type, return `default`. Output only valid Python code inside a ```python``` block.",
+    "tests": "d = {'users': [{'name': 'a', 'tags': ['x']}, {'name': 'b', 'tags': ['y', 'z']}]}\nassert query_path(d, 'users.1.tags.-1') == 'z'\nassert query_path(d, 'users.0.name') == 'a'\nassert query_path(d, 'users.5.name', 'NA') == 'NA'\nassert query_path(d, 'users.bad.name', None) is None\nassert query_path({'a': {'0': 'strkey'}}, 'a.0') == 'strkey'"
+  },
+  {
+    "id": "code_08",
+    "name": "token_bucket_limiter",
+    "prompt": "Write a Python class `TokenBucket(rate: float, capacity: float)` where `rate` is tokens added per second and bucket starts full at `capacity`. Implement `allow(self, now: float, cost: float = 1.0) -> bool` that refills based on elapsed time since last call (never exceeding `capacity`, never going backward in time if `now < last_time`), and if tokens >= cost deducts `cost` and returns `True`, else returns `False` without deducting. Output only valid Python code inside a ```python``` block.",
+    "tests": "tb = TokenBucket(rate=2.0, capacity=4.0)\nassert tb.allow(0.0, 3.0) is True\nassert tb.allow(0.0, 2.0) is False\nassert tb.allow(0.5, 2.0) is True\nassert tb.allow(0.5, 0.1) is False\nassert tb.allow(10.0, 4.0) is True\nassert tb.allow(10.0, 0.1) is False"
+  },
+  {
+    "id": "code_09",
+    "name": "structured_tool_call_json",
+    "mode": "json_tool",
+    "prompt": "You must respond with ONLY a single valid JSON object (no markdown, no explanation) representing a tool call to schedule a Jetson benchmark. Schema: {\"tool\": \"run_benchmark\", \"arguments\": {\"model\": string, \"quant\": \"Q4_K_M\"|\"Q8_0\", \"use_dspark\": boolean, \"max_draft_tokens\": integer (1..7), \"ctx_size\": integer}}. Request: Benchmark MiniCPM5-15B-A2.5B in Q8_0 with DSpark enabled using 5 draft tokens and context 4096.",
+    "expected_json": {
+      "tool": "run_benchmark",
+      "arguments": {
+        "model": "MiniCPM5-15B-A2.5B",
+        "quant": "Q8_0",
+        "use_dspark": true,
+        "max_draft_tokens": 5,
+        "ctx_size": 4096
+      }
+    }
+  },
+  {
+    "id": "code_10",
+    "name": "matrix_spiral_order",
+    "prompt": "Write a Python function `spiral_order(matrix: list[list[int]]) -> list[int]` that returns all elements of an m x n matrix in clockwise spiral order. Handle empty matrices, 1-row, and 1-column matrices cleanly. Output only valid Python code inside a ```python``` block.",
+    "tests": "assert spiral_order([]) == []\nassert spiral_order([[1,2,3],[4,5,6],[7,8,9]]) == [1,2,3,6,9,8,7,4,5]\nassert spiral_order([[1,2,3,4],[5,6,7,8],[9,10,11,12]]) == [1,2,3,4,8,12,11,10,9,5,6,7]\nassert spiral_order([[7]]) == [7]\nassert spiral_order([[1],[2],[3]]) == [1,2,3]"
+  }
+]

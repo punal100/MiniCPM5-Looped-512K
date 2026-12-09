@@ -1,0 +1,539 @@
+{
+  "failure_steps": 219,
+  "normal_steps": 179,
+  "top_positive_gate_heads": [
+    {
+      "layer": 22,
+      "head": 2,
+      "fail_gate": 0.3451,
+      "norm_gate": 0.26,
+      "delta": 0.0851
+    },
+    {
+      "layer": 23,
+      "head": 9,
+      "fail_gate": 0.3932,
+      "norm_gate": 0.312,
+      "delta": 0.0812
+    },
+    {
+      "layer": 19,
+      "head": 22,
+      "fail_gate": 0.3268,
+      "norm_gate": 0.2472,
+      "delta": 0.0796
+    },
+    {
+      "layer": 19,
+      "head": 16,
+      "fail_gate": 0.333,
+      "norm_gate": 0.2554,
+      "delta": 0.0776
+    },
+    {
+      "layer": 20,
+      "head": 26,
+      "fail_gate": 0.3247,
+      "norm_gate": 0.2472,
+      "delta": 0.0775
+    },
+    {
+      "layer": 24,
+      "head": 27,
+      "fail_gate": 0.5425,
+      "norm_gate": 0.4656,
+      "delta": 0.077
+    },
+    {
+      "layer": 23,
+      "head": 12,
+      "fail_gate": 0.4094,
+      "norm_gate": 0.3347,
+      "delta": 0.0746
+    },
+    {
+      "layer": 20,
+      "head": 25,
+      "fail_gate": 0.3464,
+      "norm_gate": 0.2721,
+      "delta": 0.0743
+    },
+    {
+      "layer": 15,
+      "head": 16,
+      "fail_gate": 0.3689,
+      "norm_gate": 0.2958,
+      "delta": 0.0731
+    },
+    {
+      "layer": 12,
+      "head": 6,
+      "fail_gate": 0.3861,
+      "norm_gate": 0.3135,
+      "delta": 0.0726
+    },
+    {
+      "layer": 17,
+      "head": 29,
+      "fail_gate": 0.3283,
+      "norm_gate": 0.2561,
+      "delta": 0.0722
+    },
+    {
+      "layer": 22,
+      "head": 5,
+      "fail_gate": 0.3355,
+      "norm_gate": 0.2635,
+      "delta": 0.072
+    },
+    {
+      "layer": 21,
+      "head": 23,
+      "fail_gate": 0.4988,
+      "norm_gate": 0.4271,
+      "delta": 0.0717
+    },
+    {
+      "layer": 25,
+      "head": 5,
+      "fail_gate": 0.5706,
+      "norm_gate": 0.499,
+      "delta": 0.0716
+    },
+    {
+      "layer": 20,
+      "head": 2,
+      "fail_gate": 0.4484,
+      "norm_gate": 0.3775,
+      "delta": 0.071
+    },
+    {
+      "layer": 23,
+      "head": 7,
+      "fail_gate": 0.6357,
+      "norm_gate": 0.566,
+      "delta": 0.0697
+    },
+    {
+      "layer": 23,
+      "head": 30,
+      "fail_gate": 0.4034,
+      "norm_gate": 0.3338,
+      "delta": 0.0696
+    },
+    {
+      "layer": 13,
+      "head": 4,
+      "fail_gate": 0.3657,
+      "norm_gate": 0.297,
+      "delta": 0.0687
+    },
+    {
+      "layer": 17,
+      "head": 13,
+      "fail_gate": 0.3206,
+      "norm_gate": 0.252,
+      "delta": 0.0686
+    },
+    {
+      "layer": 19,
+      "head": 11,
+      "fail_gate": 0.4001,
+      "norm_gate": 0.3334,
+      "delta": 0.0667
+    },
+    {
+      "layer": 26,
+      "head": 18,
+      "fail_gate": 0.3534,
+      "norm_gate": 0.2868,
+      "delta": 0.0666
+    },
+    {
+      "layer": 23,
+      "head": 5,
+      "fail_gate": 0.363,
+      "norm_gate": 0.2968,
+      "delta": 0.0662
+    },
+    {
+      "layer": 17,
+      "head": 28,
+      "fail_gate": 0.4323,
+      "norm_gate": 0.368,
+      "delta": 0.0644
+    },
+    {
+      "layer": 17,
+      "head": 31,
+      "fail_gate": 0.4327,
+      "norm_gate": 0.3683,
+      "delta": 0.0643
+    }
+  ],
+  "top_negative_gate_heads": [
+    {
+      "layer": 21,
+      "head": 25,
+      "fail_gate": 0.3393,
+      "norm_gate": 0.4068,
+      "delta": -0.0675
+    },
+    {
+      "layer": 21,
+      "head": 5,
+      "fail_gate": 0.2908,
+      "norm_gate": 0.3312,
+      "delta": -0.0404
+    },
+    {
+      "layer": 21,
+      "head": 9,
+      "fail_gate": 0.1911,
+      "norm_gate": 0.2257,
+      "delta": -0.0345
+    },
+    {
+      "layer": 12,
+      "head": 3,
+      "fail_gate": 0.2667,
+      "norm_gate": 0.2987,
+      "delta": -0.032
+    },
+    {
+      "layer": 25,
+      "head": 19,
+      "fail_gate": 0.2939,
+      "norm_gate": 0.3125,
+      "delta": -0.0186
+    },
+    {
+      "layer": 27,
+      "head": 27,
+      "fail_gate": 0.2969,
+      "norm_gate": 0.3144,
+      "delta": -0.0175
+    },
+    {
+      "layer": 25,
+      "head": 18,
+      "fail_gate": 0.2975,
+      "norm_gate": 0.3146,
+      "delta": -0.0172
+    },
+    {
+      "layer": 25,
+      "head": 21,
+      "fail_gate": 0.2544,
+      "norm_gate": 0.2684,
+      "delta": -0.014
+    },
+    {
+      "layer": 25,
+      "head": 9,
+      "fail_gate": 0.4234,
+      "norm_gate": 0.437,
+      "delta": -0.0136
+    },
+    {
+      "layer": 25,
+      "head": 25,
+      "fail_gate": 0.2238,
+      "norm_gate": 0.236,
+      "delta": -0.0122
+    },
+    {
+      "layer": 21,
+      "head": 22,
+      "fail_gate": 0.3649,
+      "norm_gate": 0.3766,
+      "delta": -0.0117
+    },
+    {
+      "layer": 21,
+      "head": 19,
+      "fail_gate": 0.1644,
+      "norm_gate": 0.1752,
+      "delta": -0.0108
+    }
+  ],
+  "layer_shifts": [
+    {
+      "layer": 0,
+      "cos_fail_late": 0.59035,
+      "cos_norm": 0.60875,
+      "cos_delta": -0.0184
+    },
+    {
+      "layer": 1,
+      "cos_fail_late": 0.6153,
+      "cos_norm": 0.60257,
+      "cos_delta": 0.01273,
+      "shexp_ratio": 0.8967,
+      "shexp_to_moe_fail": 0.815,
+      "router_ent_delta": -0.0086,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 2,
+      "cos_fail_late": 0.64779,
+      "cos_norm": 0.62831,
+      "cos_delta": 0.01948,
+      "shexp_ratio": 1.1122,
+      "shexp_to_moe_fail": 0.5487,
+      "router_ent_delta": -0.0083,
+      "router_wmax_delta": 0.0019
+    },
+    {
+      "layer": 3,
+      "cos_fail_late": 0.65057,
+      "cos_norm": 0.64433,
+      "cos_delta": 0.00623,
+      "shexp_ratio": 1.0384,
+      "shexp_to_moe_fail": 1.0745,
+      "router_ent_delta": -0.009,
+      "router_wmax_delta": 0.0024
+    },
+    {
+      "layer": 4,
+      "cos_fail_late": 0.59417,
+      "cos_norm": 0.60855,
+      "cos_delta": -0.01438,
+      "shexp_ratio": 1.1092,
+      "shexp_to_moe_fail": 0.804,
+      "router_ent_delta": -0.0086,
+      "router_wmax_delta": 0.0025
+    },
+    {
+      "layer": 5,
+      "cos_fail_late": 0.64332,
+      "cos_norm": 0.63121,
+      "cos_delta": 0.01211,
+      "shexp_ratio": 0.9831,
+      "shexp_to_moe_fail": 0.8984,
+      "router_ent_delta": -0.0087,
+      "router_wmax_delta": 0.0024
+    },
+    {
+      "layer": 6,
+      "cos_fail_late": 0.59858,
+      "cos_norm": 0.60672,
+      "cos_delta": -0.00814,
+      "shexp_ratio": 0.9446,
+      "shexp_to_moe_fail": 0.6878,
+      "router_ent_delta": -0.0089,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 7,
+      "cos_fail_late": 0.5933,
+      "cos_norm": 0.58931,
+      "cos_delta": 0.00399,
+      "shexp_ratio": 0.9871,
+      "shexp_to_moe_fail": 0.6703,
+      "router_ent_delta": -0.0088,
+      "router_wmax_delta": 0.002
+    },
+    {
+      "layer": 8,
+      "cos_fail_late": 0.57495,
+      "cos_norm": 0.588,
+      "cos_delta": -0.01306,
+      "shexp_ratio": 0.9369,
+      "shexp_to_moe_fail": 0.5361,
+      "router_ent_delta": -0.0087,
+      "router_wmax_delta": 0.0022
+    },
+    {
+      "layer": 9,
+      "cos_fail_late": 0.61102,
+      "cos_norm": 0.60719,
+      "cos_delta": 0.00383,
+      "shexp_ratio": 1.0648,
+      "shexp_to_moe_fail": 0.6287,
+      "router_ent_delta": -0.0085,
+      "router_wmax_delta": 0.002
+    },
+    {
+      "layer": 10,
+      "cos_fail_late": 0.61597,
+      "cos_norm": 0.61172,
+      "cos_delta": 0.00424,
+      "shexp_ratio": 0.9688,
+      "shexp_to_moe_fail": 0.6117,
+      "router_ent_delta": -0.0088,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 11,
+      "cos_fail_late": 0.61265,
+      "cos_norm": 0.62193,
+      "cos_delta": -0.00928,
+      "shexp_ratio": 0.8969,
+      "shexp_to_moe_fail": 0.595,
+      "router_ent_delta": -0.0088,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 12,
+      "cos_fail_late": 0.63086,
+      "cos_norm": 0.62846,
+      "cos_delta": 0.0024,
+      "shexp_ratio": 0.9977,
+      "shexp_to_moe_fail": 0.6589,
+      "router_ent_delta": -0.0085,
+      "router_wmax_delta": 0.002
+    },
+    {
+      "layer": 13,
+      "cos_fail_late": 0.64835,
+      "cos_norm": 0.63284,
+      "cos_delta": 0.01551,
+      "shexp_ratio": 0.9351,
+      "shexp_to_moe_fail": 0.647,
+      "router_ent_delta": -0.0074,
+      "router_wmax_delta": 0.0018
+    },
+    {
+      "layer": 14,
+      "cos_fail_late": 0.67569,
+      "cos_norm": 0.65871,
+      "cos_delta": 0.01698,
+      "shexp_ratio": 0.9933,
+      "shexp_to_moe_fail": 0.7835,
+      "router_ent_delta": -0.0081,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 15,
+      "cos_fail_late": 0.65386,
+      "cos_norm": 0.6385,
+      "cos_delta": 0.01535,
+      "shexp_ratio": 1.024,
+      "shexp_to_moe_fail": 0.6713,
+      "router_ent_delta": -0.0086,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 16,
+      "cos_fail_late": 0.69333,
+      "cos_norm": 0.68539,
+      "cos_delta": 0.00794,
+      "shexp_ratio": 1.0118,
+      "shexp_to_moe_fail": 0.8444,
+      "router_ent_delta": -0.0079,
+      "router_wmax_delta": 0.0019
+    },
+    {
+      "layer": 17,
+      "cos_fail_late": 0.83714,
+      "cos_norm": 0.82736,
+      "cos_delta": 0.00979,
+      "shexp_ratio": 1.0091,
+      "shexp_to_moe_fail": 2.3252,
+      "router_ent_delta": -0.0086,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 18,
+      "cos_fail_late": 0.7276,
+      "cos_norm": 0.73244,
+      "cos_delta": -0.00484,
+      "shexp_ratio": 0.9331,
+      "shexp_to_moe_fail": 0.9521,
+      "router_ent_delta": -0.0081,
+      "router_wmax_delta": 0.002
+    },
+    {
+      "layer": 19,
+      "cos_fail_late": 0.70398,
+      "cos_norm": 0.7203,
+      "cos_delta": -0.01632,
+      "shexp_ratio": 0.9458,
+      "shexp_to_moe_fail": 0.9773,
+      "router_ent_delta": -0.0083,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 20,
+      "cos_fail_late": 0.76462,
+      "cos_norm": 0.78191,
+      "cos_delta": -0.01729,
+      "shexp_ratio": 0.9251,
+      "shexp_to_moe_fail": 1.6044,
+      "router_ent_delta": -0.0084,
+      "router_wmax_delta": 0.0024
+    },
+    {
+      "layer": 21,
+      "cos_fail_late": 0.72138,
+      "cos_norm": 0.71929,
+      "cos_delta": 0.00208,
+      "shexp_ratio": 0.9318,
+      "shexp_to_moe_fail": 1.1445,
+      "router_ent_delta": -0.0089,
+      "router_wmax_delta": 0.0022
+    },
+    {
+      "layer": 22,
+      "cos_fail_late": 0.66602,
+      "cos_norm": 0.67253,
+      "cos_delta": -0.00651,
+      "shexp_ratio": 1.0759,
+      "shexp_to_moe_fail": 0.8165,
+      "router_ent_delta": -0.0073,
+      "router_wmax_delta": 0.0018
+    },
+    {
+      "layer": 23,
+      "cos_fail_late": 0.67598,
+      "cos_norm": 0.67995,
+      "cos_delta": -0.00398,
+      "shexp_ratio": 1.0014,
+      "shexp_to_moe_fail": 0.9102,
+      "router_ent_delta": -0.0074,
+      "router_wmax_delta": 0.0018
+    },
+    {
+      "layer": 24,
+      "cos_fail_late": 0.69787,
+      "cos_norm": 0.70062,
+      "cos_delta": -0.00275,
+      "shexp_ratio": 0.9677,
+      "shexp_to_moe_fail": 1.5126,
+      "router_ent_delta": -0.0088,
+      "router_wmax_delta": 0.0023
+    },
+    {
+      "layer": 25,
+      "cos_fail_late": 0.84098,
+      "cos_norm": 0.84879,
+      "cos_delta": -0.00781,
+      "shexp_ratio": 0.9795,
+      "shexp_to_moe_fail": 3.021,
+      "router_ent_delta": -0.0078,
+      "router_wmax_delta": 0.0019
+    },
+    {
+      "layer": 26,
+      "cos_fail_late": 0.80575,
+      "cos_norm": 0.81428,
+      "cos_delta": -0.00853,
+      "shexp_ratio": 0.9593,
+      "shexp_to_moe_fail": 2.359,
+      "router_ent_delta": -0.0077,
+      "router_wmax_delta": 0.0018
+    },
+    {
+      "layer": 27,
+      "cos_fail_late": 0.4516,
+      "cos_norm": 0.4783,
+      "cos_delta": -0.0267,
+      "shexp_ratio": 1.067,
+      "shexp_to_moe_fail": 2.9001,
+      "router_ent_delta": 0.0,
+      "router_wmax_delta": 0.0
+    }
+  ],
+  "structural_shexp_outliers": []
+}

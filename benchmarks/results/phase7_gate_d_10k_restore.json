@@ -1,0 +1,102 @@
+{
+  "timestamp": "2026-12-04T20:27:28.484411",
+  "url": "http://127.0.0.1:8080",
+  "nvme_path": "/home/nvidia/llm-workspace/kv_cache/kvq_tier2.bin",
+  "gate_d_restore": {
+    "snapshot_filename": "test_10k.bin",
+    "target_tokens": 10240,
+    "haystack_tokens": 10261,
+    "restore_wall_s": 0.09,
+    "server_response": {
+      "id_slot": 0,
+      "filename": "test_10k.bin",
+      "n_restored": 10452,
+      "n_read": 13572481,
+      "timings": {
+        "restore_ms": 85.545
+      }
+    },
+    "pass_count": 3,
+    "total_probes": 3,
+    "probes": [
+      {
+        "depth_name": "early_12pct_reload",
+        "depth_frac": 0.12,
+        "expected": "QUASAR-3182-EARLY",
+        "content": "QUASAR-3182-EARLY",
+        "reasoning_preview": "We need answer. Need identify exact cobalt beacon calibration cipher from archive. We saw ARCHIVE ENTRY [DELTA]: The cobalt beacon calibration cipher is QUASAR-3182-EARLY. Need reply only cipher. Ensure exact. Final only code.",
+        "passed": true,
+        "passed_in_reasoning": true,
+        "cache_n": 10376,
+        "prompt_n": 42,
+        "completion_tokens": 64,
+        "tg_tok_s": 2.87,
+        "ttft_s": 5.92,
+        "wall_s": 28.18,
+        "hw": {
+          "peak_used_mib": 6737.1,
+          "peak_swap_mib": 372.5,
+          "swap_delta_mib": 1.0,
+          "peak_srv_rss_mib": 5980.9,
+          "srv_hwm_mib": 5980.9,
+          "peak_temp_c": 58.6,
+          "kv_disk_mib": 184.4,
+          "nvme_rd_mib": 31119.3,
+          "nvme_wr_mib": 9.9
+        }
+      },
+      {
+        "depth_name": "middle_52pct_reload",
+        "depth_frac": 0.52,
+        "expected": "COMET-6427-MID",
+        "content": "COMET-6427-MID",
+        "reasoning_preview": "We need answer only id. Need find in archive. ARCHIVE ENTRY [EPSILON]: The obsidian uplink synchronization id is COMET-6427-MID. Need reply only id. Ensure exact: COMET-6427-MID.",
+        "passed": true,
+        "passed_in_reasoning": true,
+        "cache_n": 10417,
+        "prompt_n": 45,
+        "completion_tokens": 62,
+        "tg_tok_s": 2.86,
+        "ttft_s": 5.92,
+        "wall_s": 27.59,
+        "hw": {
+          "peak_used_mib": 6771.1,
+          "peak_swap_mib": 372.5,
+          "swap_delta_mib": 0.0,
+          "peak_srv_rss_mib": 6029.7,
+          "srv_hwm_mib": 6031.9,
+          "peak_temp_c": 58.5,
+          "kv_disk_mib": 185.3,
+          "nvme_rd_mib": 30194.5,
+          "nvme_wr_mib": 10.3
+        }
+      },
+      {
+        "depth_name": "late_92pct_reload",
+        "depth_frac": 0.92,
+        "expected": "ZENITH-8915-LATE",
+        "content": "ZENITH-8915-LATE",
+        "reasoning_preview": "We need answer only hash. Need find in archive. Tundra repeater diagnostic hash is ZENITH-8915-LATE from ARCHIVE ENTRY [ZETA]. Need reply only hash. Ensure exact. ZENITH-8915-LATE.",
+        "passed": true,
+        "passed_in_reasoning": true,
+        "cache_n": 10461,
+        "prompt_n": 42,
+        "completion_tokens": 62,
+        "tg_tok_s": 2.45,
+        "ttft_s": 5.85,
+        "wall_s": 31.14,
+        "hw": {
+          "peak_used_mib": 6780.3,
+          "peak_swap_mib": 372.5,
+          "swap_delta_mib": 0.0,
+          "peak_srv_rss_mib": 6041.0,
+          "srv_hwm_mib": 6041.6,
+          "peak_temp_c": 58.5,
+          "kv_disk_mib": 186.2,
+          "nvme_rd_mib": 31918.2,
+          "nvme_wr_mib": 10.6
+        }
+      }
+    ]
+  }
+}

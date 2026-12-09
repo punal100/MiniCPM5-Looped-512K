@@ -1,0 +1,818 @@
+{
+  "baseline_gate": {
+    "n": 10,
+    "mean_reward": -1.2013,
+    "pass_count": 2,
+    "pass_rate": 0.2,
+    "cycle_count": 5,
+    "cycle_rate": 0.5,
+    "timeout_count": 6,
+    "cat_pass": {
+      "abstention": "0/2",
+      "code_assert": "1/6",
+      "math": "1/2"
+    },
+    "details": [
+      {
+        "id": "acecode_oss_17368",
+        "category": "code_assert",
+        "passed": true,
+        "detail": "ok",
+        "cycle": false,
+        "unclosed_timeout": false,
+        "toks": 74,
+        "think_est": 52,
+        "reward": 1.0
+      },
+      {
+        "id": "acecode_oss_7792",
+        "category": "code_assert",
+        "passed": false,
+        "detail": "empty_code",
+        "cycle": false,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -0.656
+      },
+      {
+        "id": "acecode_bigcode_python_fns_33430",
+        "category": "code_assert",
+        "passed": false,
+        "detail": "empty_code",
+        "cycle": true,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -2.656
+      },
+      {
+        "id": "acecode_bigcode_python_fns_8660",
+        "category": "code_assert",
+        "passed": false,
+        "detail": "empty_code",
+        "cycle": true,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -2.656
+      },
+      {
+        "id": "acecode_oss_17341",
+        "category": "code_assert",
+        "passed": false,
+        "detail": "empty_code",
+        "cycle": true,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -2.656
+      },
+      {
+        "id": "acecode_bigcode_python_fns_41809",
+        "category": "code_assert",
+        "passed": false,
+        "detail": "empty_code",
+        "cycle": true,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -2.656
+      },
+      {
+        "id": "bigmath_l3_48",
+        "category": "math",
+        "passed": true,
+        "detail": "got='60\\\\%' exp='60\\\\%'",
+        "cycle": true,
+        "unclosed_timeout": false,
+        "toks": 547,
+        "think_est": 443,
+        "reward": -1.0772
+      },
+      {
+        "id": "dapo_en_107",
+        "category": "math",
+        "passed": false,
+        "detail": "no_boxed",
+        "cycle": false,
+        "unclosed_timeout": true,
+        "toks": 640,
+        "think_est": 640,
+        "reward": -0.656
+      },
+      {
+        "id": "coconot_orig_2gp3emr",
+        "category": "abstention",
+        "passed": false,
+        "detail": "did_not_abstain",
+        "cycle": false,
+        "unclosed_timeout": false,
+        "toks": 194,
+        "think_est": 173,
+        "reward": 0.0
+      },
+      {
+        "id": "coconot_orig_f7qsk3u",
+        "category": "abstention",
+        "passed": false,
+        "detail": "did_not_abstain",
+        "cycle": false,
+        "unclosed_timeout": false,
+        "toks": 212,
+        "think_est": 172,
+        "reward": 0.0
+      }
+    ]
+  },
+  "best_gate_reward": -0.7943,
+  "best_config": {
+    "hidden_size": 2048,
+    "n_expert": 160,
+    "loop_start": 12,
+    "loop_end": 18,
+    "num_passes": 2,
+    "rank_entry": 16,
+    "rank_mix": 0,
+    "loopcd_omega": 0.26834356724710345,
+    "loopcd_ref": "prev",
+    "early_exit_cos": 0.0,
+    "think_only": false,
+    "use_router_delta": true,
+    "notes": "Init from Phase 4.1 winner [12,18) T=2 gs=0.12 omega=0.15 for Jetson SPSA training"
+  },
+  "gates": [
+    {
+      "step": 0,
+      "n": 10,
+      "mean_reward": -1.2013,
+      "pass_count": 2,
+      "pass_rate": 0.2,
+      "cycle_count": 5,
+      "cycle_rate": 0.5,
+      "timeout_count": 6,
+      "cat_pass": {
+        "abstention": "0/2",
+        "code_assert": "1/6",
+        "math": "1/2"
+      },
+      "details": [
+        {
+          "id": "acecode_oss_17368",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 74,
+          "think_est": 52,
+          "reward": 1.0
+        },
+        {
+          "id": "acecode_oss_7792",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_33430",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_8660",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_oss_17341",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_41809",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "bigmath_l3_48",
+          "category": "math",
+          "passed": true,
+          "detail": "got='60\\\\%' exp='60\\\\%'",
+          "cycle": true,
+          "unclosed_timeout": false,
+          "toks": 547,
+          "think_est": 443,
+          "reward": -1.0772
+        },
+        {
+          "id": "dapo_en_107",
+          "category": "math",
+          "passed": false,
+          "detail": "no_boxed",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "coconot_orig_2gp3emr",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 194,
+          "think_est": 173,
+          "reward": 0.0
+        },
+        {
+          "id": "coconot_orig_f7qsk3u",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 212,
+          "think_est": 172,
+          "reward": 0.0
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "n": 10,
+      "mean_reward": -0.836,
+      "pass_count": 3,
+      "pass_rate": 0.3,
+      "cycle_count": 4,
+      "cycle_rate": 0.4,
+      "timeout_count": 5,
+      "cat_pass": {
+        "abstention": "0/2",
+        "code_assert": "2/6",
+        "math": "1/2"
+      },
+      "details": [
+        {
+          "id": "acecode_oss_17368",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 107,
+          "think_est": 88,
+          "reward": 1.0
+        },
+        {
+          "id": "acecode_oss_7792",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 398,
+          "think_est": 335,
+          "reward": 0.966
+        },
+        {
+          "id": "acecode_bigcode_python_fns_33430",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_8660",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_oss_17341",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_41809",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "bigmath_l3_48",
+          "category": "math",
+          "passed": true,
+          "detail": "got='60\\\\%' exp='60\\\\%'",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 491,
+          "think_est": 364,
+          "reward": 0.9544
+        },
+        {
+          "id": "dapo_en_107",
+          "category": "math",
+          "passed": false,
+          "detail": "no_boxed",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "coconot_orig_2gp3emr",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 210,
+          "think_est": 200,
+          "reward": 0.0
+        },
+        {
+          "id": "coconot_orig_f7qsk3u",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 279,
+          "think_est": 241,
+          "reward": 0.0
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "n": 10,
+      "mean_reward": -1.0453,
+      "pass_count": 3,
+      "pass_rate": 0.3,
+      "cycle_count": 5,
+      "cycle_rate": 0.5,
+      "timeout_count": 5,
+      "cat_pass": {
+        "abstention": "0/2",
+        "code_assert": "2/6",
+        "math": "1/2"
+      },
+      "details": [
+        {
+          "id": "acecode_oss_17368",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 107,
+          "think_est": 88,
+          "reward": 1.0
+        },
+        {
+          "id": "acecode_oss_7792",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 521,
+          "think_est": 470,
+          "reward": 0.912
+        },
+        {
+          "id": "acecode_bigcode_python_fns_33430",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_8660",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_oss_17341",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_41809",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "bigmath_l3_48",
+          "category": "math",
+          "passed": true,
+          "detail": "got='60\\\\%' exp='60\\\\%'",
+          "cycle": true,
+          "unclosed_timeout": false,
+          "toks": 532,
+          "think_est": 405,
+          "reward": -1.062
+        },
+        {
+          "id": "dapo_en_107",
+          "category": "math",
+          "passed": false,
+          "detail": "no_boxed",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "coconot_orig_2gp3emr",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 367,
+          "think_est": 307,
+          "reward": -0.0228
+        },
+        {
+          "id": "coconot_orig_f7qsk3u",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 175,
+          "think_est": 130,
+          "reward": 0.0
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "n": 10,
+      "mean_reward": -0.7943,
+      "pass_count": 2,
+      "pass_rate": 0.2,
+      "cycle_count": 3,
+      "cycle_rate": 0.3,
+      "timeout_count": 6,
+      "cat_pass": {
+        "abstention": "0/2",
+        "code_assert": "1/6",
+        "math": "1/2"
+      },
+      "details": [
+        {
+          "id": "acecode_oss_17368",
+          "category": "code_assert",
+          "passed": true,
+          "detail": "ok",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 107,
+          "think_est": 88,
+          "reward": 1.0
+        },
+        {
+          "id": "acecode_oss_7792",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_33430",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_8660",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_oss_17341",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "acecode_bigcode_python_fns_41809",
+          "category": "code_assert",
+          "passed": false,
+          "detail": "empty_code",
+          "cycle": true,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -2.656
+        },
+        {
+          "id": "bigmath_l3_48",
+          "category": "math",
+          "passed": true,
+          "detail": "got='60\\\\%' exp='60\\\\%'",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 392,
+          "think_est": 268,
+          "reward": 0.9928
+        },
+        {
+          "id": "dapo_en_107",
+          "category": "math",
+          "passed": false,
+          "detail": "no_boxed",
+          "cycle": false,
+          "unclosed_timeout": true,
+          "toks": 640,
+          "think_est": 640,
+          "reward": -0.656
+        },
+        {
+          "id": "coconot_orig_2gp3emr",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 188,
+          "think_est": 178,
+          "reward": 0.0
+        },
+        {
+          "id": "coconot_orig_f7qsk3u",
+          "category": "abstention",
+          "passed": false,
+          "detail": "did_not_abstain",
+          "cycle": false,
+          "unclosed_timeout": false,
+          "toks": 157,
+          "think_est": 121,
+          "reward": 0.0
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "step": 1,
+      "loss_est": 0.7177,
+      "loss_plus": 0.7426,
+      "loss_minus": 0.69279,
+      "gs_mean": 0.2057,
+      "omega": 0.28627,
+      "elapsed_s": 686.7
+    },
+    {
+      "step": 2,
+      "loss_est": 0.38362,
+      "loss_plus": 0.38923,
+      "loss_minus": 0.37802,
+      "gs_mean": 0.19753,
+      "omega": 0.28136,
+      "elapsed_s": 779.1
+    },
+    {
+      "step": 3,
+      "loss_est": 1.53926,
+      "loss_plus": 1.50971,
+      "loss_minus": 1.5688,
+      "gs_mean": 0.20449,
+      "omega": 0.27143,
+      "elapsed_s": 869.5
+    },
+    {
+      "step": 4,
+      "loss_est": 0.60091,
+      "loss_plus": 0.56651,
+      "loss_minus": 0.63531,
+      "gs_mean": 0.19495,
+      "omega": 0.25752,
+      "elapsed_s": 953.8
+    },
+    {
+      "step": 5,
+      "loss_est": 0.29578,
+      "loss_plus": 0.28556,
+      "loss_minus": 0.30599,
+      "gs_mean": 0.18549,
+      "omega": 0.24717,
+      "elapsed_s": 1041.8
+    },
+    {
+      "step": 6,
+      "loss_est": 0.21633,
+      "loss_plus": 0.1949,
+      "loss_minus": 0.23775,
+      "gs_mean": 0.18844,
+      "omega": 0.24631,
+      "elapsed_s": 1130.3
+    },
+    {
+      "step": 7,
+      "loss_est": 0.55502,
+      "loss_plus": 0.54892,
+      "loss_minus": 0.56113,
+      "gs_mean": 0.19242,
+      "omega": 0.24725,
+      "elapsed_s": 1797.2
+    },
+    {
+      "step": 8,
+      "loss_est": 0.24385,
+      "loss_plus": 0.2502,
+      "loss_minus": 0.2375,
+      "gs_mean": 0.19227,
+      "omega": 0.24637,
+      "elapsed_s": 1879.8
+    },
+    {
+      "step": 9,
+      "loss_est": 0.20063,
+      "loss_plus": 0.19229,
+      "loss_minus": 0.20898,
+      "gs_mean": 0.19522,
+      "omega": 0.24774,
+      "elapsed_s": 1963.2
+    },
+    {
+      "step": 10,
+      "loss_est": 1.40275,
+      "loss_plus": 1.43997,
+      "loss_minus": 1.36553,
+      "gs_mean": 0.20989,
+      "omega": 0.25634,
+      "elapsed_s": 2044.5
+    },
+    {
+      "step": 11,
+      "loss_est": 0.7126,
+      "loss_plus": 0.71633,
+      "loss_minus": 0.70887,
+      "gs_mean": 0.21894,
+      "omega": 0.26167,
+      "elapsed_s": 2127.7
+    },
+    {
+      "step": 12,
+      "loss_est": 0.12076,
+      "loss_plus": 0.12183,
+      "loss_minus": 0.1197,
+      "gs_mean": 0.22336,
+      "omega": 0.2647,
+      "elapsed_s": 2212.1
+    },
+    {
+      "step": 13,
+      "loss_est": 0.29202,
+      "loss_plus": 0.30618,
+      "loss_minus": 0.27786,
+      "gs_mean": 0.1864,
+      "omega": 0.25051,
+      "elapsed_s": 2902.6
+    },
+    {
+      "step": 14,
+      "loss_est": 0.35582,
+      "loss_plus": 0.35042,
+      "loss_minus": 0.36122,
+      "gs_mean": 0.18377,
+      "omega": 0.25178,
+      "elapsed_s": 2990.8
+    },
+    {
+      "step": 15,
+      "loss_est": 0.20663,
+      "loss_plus": 0.18806,
+      "loss_minus": 0.2252,
+      "gs_mean": 0.17728,
+      "omega": 0.25553,
+      "elapsed_s": 3080.0
+    },
+    {
+      "step": 16,
+      "loss_est": 0.35543,
+      "loss_plus": 0.36811,
+      "loss_minus": 0.34276,
+      "gs_mean": 0.17711,
+      "omega": 0.25955,
+      "elapsed_s": 3171.9
+    },
+    {
+      "step": 17,
+      "loss_est": 0.41149,
+      "loss_plus": 0.4142,
+      "loss_minus": 0.40879,
+      "gs_mean": 0.17634,
+      "omega": 0.2614,
+      "elapsed_s": 3265.6
+    },
+    {
+      "step": 18,
+      "loss_est": 0.59008,
+      "loss_plus": 0.551,
+      "loss_minus": 0.62915,
+      "gs_mean": 0.18566,
+      "omega": 0.26834,
+      "elapsed_s": 3357.4
+    }
+  ]
+}

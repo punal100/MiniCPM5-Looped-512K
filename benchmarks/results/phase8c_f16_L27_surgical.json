@@ -1,0 +1,165 @@
+{
+  "exp_id": "phase8c_f16_L27_surgical",
+  "timestamp": "2026-12-05T06:24:03",
+  "suite": "full",
+  "model": "MiniCPM5-15B-A2.5B",
+  "notes": "Stage8C lossless WSP canary f16_L27_surgical",
+  "params": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 1024,
+    "thinking": "auto"
+  },
+  "speed": {
+    "mean_pp_tok_s": 15.115,
+    "mean_tg_tok_s": 10.432,
+    "mean_ttft_ms": 6611.25,
+    "total_wall_s": 406.11,
+    "mean_wall_s": 101.527,
+    "total_completion_tokens": 3957,
+    "total_think_tokens_est": 3784,
+    "mean_think_ratio": 0.951,
+    "draft_acceptance_rate": null
+  },
+  "repeat_curse_global": {
+    "mean_rep_4gram": 0.072,
+    "mean_rep_8gram": 0.017,
+    "cycle_rate": 0.25,
+    "non_termination_rate": 0.75
+  },
+  "quality": {
+    "math": {
+      "passed": 0,
+      "total": 0,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "code": {
+      "passed": 1,
+      "total": 3,
+      "accuracy": 0.3333,
+      "wall_s": 307.74
+    },
+    "hallucination": {
+      "passed": 0,
+      "total": 0,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "repeat_curse": {
+      "passed": 0,
+      "total": 1,
+      "accuracy": 0.0,
+      "wall_s": 98.37
+    },
+    "overall_passed": 1,
+    "overall_total": 4,
+    "overall_accuracy": 0.25
+  },
+  "hardware": {
+    "peak_mem_used_mb": 6942.2,
+    "peak_swap_used_mb": 393.8,
+    "max_temp_c": 62.1,
+    "nvme_read_mb": 324034.35,
+    "nvme_avg_read_mb_s": 797.19,
+    "clocks": {
+      "gpu_mhz": 1020.0
+    }
+  },
+  "tasks": [
+    {
+      "id": "code_01",
+      "category": "code",
+      "passed": false,
+      "detail": "NameError: name 'merge_intervals' is not defined",
+      "wall_s": 108.598,
+      "ttft_ms": 8459.5,
+      "pp_tok_s": 11.73,
+      "tg_tok_s": 10.23,
+      "prompt_tokens": 99,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.0344,
+      "rep_8gram": 0.0041,
+      "max_chunk_repeats": 1,
+      "cycle_detected": false,
+      "answer_preview": ""
+    },
+    {
+      "id": "code_03",
+      "category": "code",
+      "passed": true,
+      "detail": "ok",
+      "wall_s": 91.578,
+      "ttft_ms": 6861.3,
+      "pp_tok_s": 15.06,
+      "tg_tok_s": 10.45,
+      "prompt_tokens": 103,
+      "completion_tokens": 885,
+      "think_tokens_est": 712,
+      "think_ratio": 0.805,
+      "finish_reason": "stop",
+      "unclosed_think": false,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.0946,
+      "rep_8gram": 0.0347,
+      "max_chunk_repeats": 2,
+      "cycle_detected": false,
+      "answer_preview": "```python\nimport heapq\n\ndef lex_topo_sort(num_nodes: int, edges: list[tuple[int, int]]) -> list[int]:\n    adj = [set() for _ in range(num_nodes)]\n    indegree = [0] * num_nodes\n\n    for u, v in edges:\n        if v not in adj[u]:\n            adj[u].add(v)\n            indegree[v] += 1\n\n    heap = [i f"
+    },
+    {
+      "id": "code_08",
+      "category": "code",
+      "passed": false,
+      "detail": "NameError: name 'TokenBucket' is not defined",
+      "wall_s": 107.561,
+      "ttft_ms": 7317.6,
+      "pp_tok_s": 17.82,
+      "tg_tok_s": 10.22,
+      "prompt_tokens": 130,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.1373,
+      "rep_8gram": 0.0273,
+      "max_chunk_repeats": 3,
+      "cycle_detected": true,
+      "answer_preview": ""
+    },
+    {
+      "id": "rep_04",
+      "category": "repeat_curse",
+      "passed": false,
+      "detail": "got='' exp='15';cursed=True",
+      "wall_s": 98.371,
+      "ttft_ms": 3806.6,
+      "pp_tok_s": 15.85,
+      "tg_tok_s": 10.83,
+      "prompt_tokens": 60,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.022,
+      "rep_8gram": 0.0,
+      "max_chunk_repeats": 2,
+      "cycle_detected": false,
+      "answer_preview": ""
+    }
+  ]
+}

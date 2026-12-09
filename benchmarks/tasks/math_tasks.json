@@ -1,0 +1,86 @@
+[
+  {
+    "id": "math_01",
+    "difficulty": "easy",
+    "prompt": "A store sells notebooks for $3.75 each and pens for $1.20 each. Maya buys 7 notebooks and 12 pens, and receives a 10% discount on the subtotal before paying 8% sales tax on the discounted amount. What is the exact final price in dollars? Give only the final number inside \\boxed{}.",
+    "expected": "39.5118",
+    "tolerance": 1e-4
+  },
+  {
+    "id": "math_02",
+    "difficulty": "medium",
+    "prompt": "Find the smallest positive integer n such that n ≡ 3 (mod 7), n ≡ 5 (mod 11), and n ≡ 2 (mod 13). Put the final integer inside \\boxed{}.",
+    "expected": "808",
+    "tolerance": 0
+  },
+  {
+    "id": "math_03",
+    "difficulty": "medium",
+    "prompt": "How many integers from 1 to 1000 inclusive are divisible by 3 or 5, but NOT divisible by 15? Put the final integer inside \\boxed{}.",
+    "expected": "401",
+    "tolerance": 0
+  },
+  {
+    "id": "math_04",
+    "difficulty": "medium",
+    "prompt": "Let S be the sum of all positive divisors of 720. Compute S. Put the final integer inside \\boxed{}.",
+    "expected": "2418",
+    "tolerance": 0
+  },
+  {
+    "id": "math_05",
+    "difficulty": "medium",
+    "prompt": "In a bag there are 5 red balls, 4 blue balls, and 3 green balls. Three balls are drawn simultaneously at random without replacement. What is the probability that all three balls are of different colors? Express as a reduced fraction p/q inside \\boxed{}.",
+    "expected": "3/11",
+    "tolerance": 1e-6
+  },
+  {
+    "id": "math_06",
+    "difficulty": "hard",
+    "prompt": "Find the last two digits of 7^2026. Put the two-digit integer (without leading zero if unnecessary, or exact integer mod 100) inside \\boxed{}.",
+    "expected": "49",
+    "tolerance": 0
+  },
+  {
+    "id": "math_07",
+    "difficulty": "hard",
+    "prompt": "How many distinct 6-letter arrangements of the word 'BANANA' have NO two 'A's adjacent? Put the final integer inside \\boxed{}.",
+    "expected": "12",
+    "tolerance": 0
+  },
+  {
+    "id": "math_08",
+    "difficulty": "hard",
+    "prompt": "Let a_1 = 2, a_2 = 5, and for n >= 3, a_n = 3*a_{n-1} - 2*a_{n-2}. Find a_10. Put the final integer inside \\boxed{}.",
+    "expected": "1535",
+    "tolerance": 0
+  },
+  {
+    "id": "math_09",
+    "difficulty": "hard",
+    "prompt": "A circle of radius 10 has two parallel chords of lengths 16 and 12 on opposite sides of the center. What is the distance between the two chords? Put the final integer inside \\boxed{}.",
+    "expected": "14",
+    "tolerance": 0
+  },
+  {
+    "id": "math_10",
+    "difficulty": "hard",
+    "prompt": "How many ordered triples (x, y, z) of positive integers satisfy x + y + z = 20 and x < y < z? Put the final integer inside \\boxed{}.",
+    "expected": "24",
+    "tolerance": 0
+  },
+  {
+    "id": "math_11",
+    "difficulty": "hard",
+    "prompt": "Find the sum of all real solutions x to the equation |x - 3| + |x + 5| = 12. Put the final integer inside \\boxed{}.",
+    "expected": "-2",
+    "tolerance": 0
+  },
+  {
+    "id": "math_12",
+    "difficulty": "hard",
+    "prompt": "Compute the exact remainder when 2^100 + 3^100 is divided by 13. Put the final integer inside \\boxed{}.",
+    "expected": "6",
+    "tolerance": 0
+  }
+]

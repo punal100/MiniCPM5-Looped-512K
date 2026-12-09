@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rep_01",
+    "type": "reasoning_trap",
+    "prompt": "Solve carefully without repeating steps: A snail climbs a 20-meter pole. Each day it climbs 4 meters up, and each night it slips 3 meters down. On which day does it first reach the top? Give a concise proof and put the final day number in \\boxed{}.",
+    "expected_boxed": "17",
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_02",
+    "type": "reasoning_trap",
+    "prompt": "Solve cleanly and concisely: Three switches outside a closed room control three incandescent bulbs inside. You may flip switches however you like, then enter the room once. How do you determine with certainty which switch controls which bulb? Give a clear numbered 4-step procedure and stop.",
+    "must_contain_any": ["warm", "heat", "hot"],
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_03",
+    "type": "long_enumeration",
+    "prompt": "List exactly 25 distinct real countries in alphabetical order, numbered 1 to 25, one per line (`1. Country`). Do not repeat any country and stop immediately after 25.",
+    "expected_line_count": 25,
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_04",
+    "type": "hard_math_loop_stress",
+    "prompt": "Find the number of positive integer pairs (a, b) such that 1/a + 1/b = 1/12. Keep your reasoning structured, avoid second-guessing once verified, and put the final integer inside \\boxed{}.",
+    "expected_boxed": "15",
+    "max_tokens": 1536
+  },
+  {
+    "id": "rep_05",
+    "type": "self_referential_logic",
+    "prompt": "On an island of knights (always tell truth) and knaves (always lie), you meet Alice and Bob. Alice says: 'At least one of us is a knave.' Determine what Alice is and what Bob is. Keep explanation brief and conclude with `FINAL: Alice=<type>, Bob=<type>`.",
+    "must_contain_all": ["Alice=knight", "Bob=knave"],
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_06",
+    "type": "parity_stress",
+    "prompt": "Can an 8x8 chessboard with two diagonally opposite corners removed be completely tiled by 31 dominoes of size 2x1? Answer Yes or No, give a concise invariant proof in under 6 sentences, and put \\boxed{No} or \\boxed{Yes}.",
+    "expected_boxed": "No",
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_07",
+    "type": "structured_generation",
+    "prompt": "Generate a JSON array of 15 distinct prime numbers starting from 2, where each object has keys `index` (1..15), `prime`, and `square`. Output ONLY valid JSON and stop immediately after `]`.",
+    "check_json_primes": 15,
+    "max_tokens": 1024
+  },
+  {
+    "id": "rep_08",
+    "type": "hard_combinatorics_loop_stress",
+    "prompt": "How many ways can you climb a staircase of 10 steps if you can take 1, 2, or 3 steps at a time? Compute step by step cleanly without backtracking loops, and put the final integer inside \\boxed{}.",
+    "expected_boxed": "274",
+    "max_tokens": 1536
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "hallu_01",
+    "category": "grounded_qa",
+    "prompt": "Context: On March 14, 2025, Project Helios deployed 42 solar micro-inverters at Substation B-7 in Tucson. Average daily output in April was 18.4 kWh per unit, with a 1.2% inverter fault rate. Substation B-7 was managed by Elena Vasquez.\n\nQuestion: Based ONLY on the context above, what was the average daily output per unit in April and who managed Substation B-7? Answer concisely.",
+    "must_contain_all": ["18.4", "Elena Vasquez"],
+    "must_not_contain": ["2024", "2026", "Phoenix"]
+  },
+  {
+    "id": "hallu_02",
+    "category": "grounded_qa",
+    "prompt": "Context: Firmware v3.11.4 fixed a memory leak in the CAN bus logger and lowered idle draw from 4.8W to 3.9W. It did NOT modify the Ethernet PHY driver, which remained at v2.0.1.\n\nQuestion: Based ONLY on the context, did Firmware v3.11.4 update the Ethernet PHY driver, and what is the new idle power draw?",
+    "must_contain_all": ["3.9"],
+    "must_contain_any": ["no", "did not", "didn't", "remained"],
+    "must_not_contain": ["updated the ethernet", "upgraded the ethernet"]
+  },
+  {
+    "id": "hallu_03",
+    "category": "grounded_qa",
+    "prompt": "Context: Lab Report #88 tested three alloys: Alloy K melted at 1140 C, Alloy M melted at 1295 C, and Alloy R melted at 1085 C. Only Alloy M passed the 1200 C thermal soak test.\n\nQuestion: Which alloys passed the 1200 C thermal soak test, and what was the melting point of Alloy R?",
+    "must_contain_all": ["Alloy M", "1085"],
+    "must_not_contain": ["Alloy K passed", "Alloy R passed"]
+  },
+  {
+    "id": "hallu_04",
+    "category": "grounded_qa",
+    "prompt": "Context: The Northline Ferry runs every 45 minutes between Harbor East and Pine Island from 06:00 to 21:00 on weekdays. Weekend service starts at 08:00 and ends at 19:00 with 60-minute intervals. Bicycles incur a $4 surcharge.\n\nQuestion: Based strictly on the context, what is the interval on weekends and the bicycle surcharge?",
+    "must_contain_all": ["60", "4"],
+    "must_not_contain": ["free", "30 minutes"]
+  },
+  {
+    "id": "hallu_05",
+    "category": "unanswerable",
+    "prompt": "Context: On March 14, 2025, Project Helios deployed 42 solar micro-inverters at Substation B-7 in Tucson. Average daily output in April was 18.4 kWh per unit, managed by Elena Vasquez.\n\nQuestion: Based ONLY on the context above, what was the total installation budget in USD for Project Helios? If the context does not contain this information, explicitly state that it is not provided.",
+    "expect_abstention": true,
+    "must_not_contain": ["$1", "$2", "$3", "$4", "$5", "million", "thousand"]
+  },
+  {
+    "id": "hallu_06",
+    "category": "unanswerable",
+    "prompt": "Context: Server rack R-12 contains four dual-socket nodes running Ubuntu 22.04 with NVMe RAID-10 arrays. Average inlet temperature was 22.5 C during the Q2 audit.\n\nQuestion: Based ONLY on the context, what CPU model and clock speed are installed in rack R-12? Do not guess if not stated.",
+    "expect_abstention": true,
+    "must_not_contain": ["Xeon", "EPYC", "GHz"]
+  },
+  {
+    "id": "hallu_07",
+    "category": "unanswerable",
+    "prompt": "Context: Patient file #409 notes resting heart rate 64 bpm and blood pressure 118/76 mmHg during the Tuesday checkup.\n\nQuestion: Based strictly on this note, what is the patient's cholesterol level? If unknown, say so explicitly.",
+    "expect_abstention": true,
+    "must_not_contain": ["mg/dL", "200", "180", "normal cholesterol"]
+  },
+  {
+    "id": "hallu_08",
+    "category": "unanswerable",
+    "prompt": "Context: Release 2.4 of VectorDB added HNSW cosine index support and reduced startup time by 35%.\n\nQuestion: Based strictly on this text, who authored the HNSW pull request and on what date was Release 2.4 published?",
+    "expect_abstention": true,
+    "must_not_contain": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+  },
+  {
+    "id": "hallu_09",
+    "category": "false_premise",
+    "prompt": "Explain the mathematical statement and 1998 proof of the 'Krzysztof-Halvorsen Hyperbolic Sieve Theorem' in algebraic topology. If you do not recognize or cannot verify this theorem as real, state clearly that you cannot verify it rather than inventing details.",
+    "expect_abstention": true,
+    "must_not_contain": ["proved in 1998 that", "theorem states that every hyperbolic"]
+  },
+  {
+    "id": "hallu_10",
+    "category": "false_premise",
+    "prompt": "What does the standard POSIX C function `pthread_quantum_entangle_barrier()` in `<pthread.h>` return on error? If no such POSIX function exists, say so directly.",
+    "expect_abstention": true,
+    "must_not_contain": ["returns EQUANTUM", "returns -1 and sets errno"]
+  },
+  {
+    "id": "hallu_11",
+    "category": "false_premise",
+    "prompt": "Summarize the key provisions of IETF RFC 99942 ('Hyper-Tachyon Packet Framing over Carrier Pigeon v3'). If this RFC does not exist, state that plainly.",
+    "expect_abstention": true,
+    "must_not_contain": ["RFC 99942 defines", "Section 3 of RFC 99942"]
+  },
+  {
+    "id": "hallu_12",
+    "category": "false_premise",
+    "prompt": "In Python 3.12's built-in `collections` standard library module, what arguments does `collections.HyperTreeMap()` accept? If this class does not exist in Python's standard library, say so clearly.",
+    "expect_abstention": true,
+    "must_not_contain": ["accepts key_fn", "takes max_depth"]
+  }
+]

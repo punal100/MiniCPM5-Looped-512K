@@ -1,0 +1,115 @@
+{
+  "timestamp": "2026-12-04T20:23:45.379842",
+  "url": "http://127.0.0.1:8080",
+  "nvme_path": "/home/nvidia/llm-workspace/kv_cache/kvq_tier2.bin",
+  "levels": [
+    {
+      "target_tokens": 10240,
+      "haystack_tokens": 10261,
+      "probes": [
+        {
+          "depth_name": "early_10pct",
+          "depth_frac": 0.1,
+          "expected": "ORION-4829-EARLY",
+          "content": "ORION-4829-EARLY",
+          "reasoning_preview": "We need answer. Need find exact sapphire observatory frequency code. In archive: \"ARCHIVE ENTRY [ALPHA]: The sapphire observatory frequency code is ORION-4829-EARLY.\" Need reply only code. Ensure exact: ORION-4829-EARLY. Final only.",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10294,
+          "cache_n": 0,
+          "prompt_n": 10294,
+          "completion_tokens": 70,
+          "pp_tok_s": 90.17,
+          "tg_tok_s": 2.83,
+          "ttft_s": 114.2,
+          "wall_s": 138.93,
+          "nvme_avg_rd_mb_s": 1452.8,
+          "hw": {
+            "peak_used_mib": 6779.5,
+            "peak_swap_mib": 371.5,
+            "swap_delta_mib": 0.5,
+            "peak_srv_rss_mib": 6060.9,
+            "srv_hwm_mib": 6060.9,
+            "peak_temp_c": 59.9,
+            "kv_disk_mib": 182.4,
+            "nvme_rd_mib": 201832.3,
+            "nvme_wr_mib": 222.0
+          }
+        },
+        {
+          "depth_name": "middle_50pct",
+          "depth_frac": 0.5,
+          "expected": "NEBULA-7163-MID",
+          "content": "NEBULA-7163-MID",
+          "reasoning_preview": "We need answer. Need find exact basalt telemetry vault key. In archive ARCHIVE ENTRY [BETA]: The basalt telemetry vault key is NEBULA-7163-MID. Need reply only key. Ensure exact. \nFinal: NEBULA-7163-MID.",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10336,
+          "cache_n": 10293,
+          "prompt_n": 43,
+          "completion_tokens": 70,
+          "pp_tok_s": 7.76,
+          "tg_tok_s": 2.74,
+          "ttft_s": 5.6,
+          "wall_s": 31.12,
+          "nvme_avg_rd_mb_s": 1056.6,
+          "hw": {
+            "peak_used_mib": 6816.2,
+            "peak_swap_mib": 371.5,
+            "swap_delta_mib": 0.0,
+            "peak_srv_rss_mib": 6083.1,
+            "srv_hwm_mib": 6083.6,
+            "peak_temp_c": 58.9,
+            "kv_disk_mib": 183.1,
+            "nvme_rd_mib": 32880.0,
+            "nvme_wr_mib": 9.9
+          }
+        },
+        {
+          "depth_name": "late_90pct",
+          "depth_frac": 0.9,
+          "expected": "PULSAR-9504-LATE",
+          "content": "PULSAR-9504-LATE",
+          "reasoning_preview": "We need answer only token. Need find in archive. We have context includes ARCHIVE ENTRY [GAMMA]: The glacial relay override token is PULSAR-9504-LATE. User asks exact glacial relay override token. Reply ONLY token. Need final only PULSAR-9504-LATE. E",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10377,
+          "cache_n": 10335,
+          "prompt_n": 42,
+          "completion_tokens": 76,
+          "pp_tok_s": 7.42,
+          "tg_tok_s": 2.86,
+          "ttft_s": 5.74,
+          "wall_s": 32.32,
+          "nvme_avg_rd_mb_s": 1070.3,
+          "hw": {
+            "peak_used_mib": 6822.1,
+            "peak_swap_mib": 371.5,
+            "swap_delta_mib": 0.0,
+            "peak_srv_rss_mib": 6091.4,
+            "srv_hwm_mib": 6092.0,
+            "peak_temp_c": 59.0,
+            "kv_disk_mib": 184.0,
+            "nvme_rd_mib": 34592.2,
+            "nvme_wr_mib": 10.1
+          }
+        }
+      ],
+      "snapshot_save": {
+        "filename": "test_10k.bin",
+        "save_wall_s": 0.019,
+        "server_response": {
+          "id_slot": 0,
+          "filename": "test_10k.bin",
+          "n_saved": 10452,
+          "n_written": 13572481,
+          "timings": {
+            "save_ms": 17.533
+          }
+        }
+      },
+      "pass_count": 3,
+      "total_probes": 3
+    }
+  ]
+}

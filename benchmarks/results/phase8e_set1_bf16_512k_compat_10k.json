@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-12-05T07:33:11.342275",
+  "url": "http://127.0.0.1:8080",
+  "nvme_path": "/home/nvidia/llm-workspace/kv_cache/kvq_tier2.bin",
+  "thinking": false,
+  "levels": [
+    {
+      "target_tokens": 10000,
+      "haystack_tokens": 9982,
+      "probes": [
+        {
+          "depth_name": "early_10pct",
+          "depth_frac": 0.1,
+          "expected": "ORION-4829-EARLY",
+          "content": "ORION-4829-EARLY",
+          "reasoning_preview": "",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10017,
+          "cache_n": 0,
+          "prompt_n": 10017,
+          "completion_tokens": 9,
+          "pp_tok_s": 143.54,
+          "tg_tok_s": 2.81,
+          "ttft_s": 69.82,
+          "wall_s": 73.03,
+          "nvme_avg_rd_mb_s": 1269.8,
+          "hw": {
+            "peak_used_mib": 6774.3,
+            "peak_swap_mib": 397.0,
+            "swap_delta_mib": 0.2,
+            "peak_srv_rss_mib": 6005.5,
+            "srv_hwm_mib": 6005.5,
+            "peak_temp_c": 59.2,
+            "kv_disk_mib": 177.6,
+            "nvme_rd_mib": 92736.2,
+            "nvme_wr_mib": 213.1
+          }
+        },
+        {
+          "depth_name": "middle_50pct",
+          "depth_frac": 0.5,
+          "expected": "NEBULA-7163-MID",
+          "content": "NEBULA-7163-MID",
+          "reasoning_preview": "",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10059,
+          "cache_n": 10025,
+          "prompt_n": 34,
+          "completion_tokens": 9,
+          "pp_tok_s": 7.64,
+          "tg_tok_s": 2.36,
+          "ttft_s": 4.52,
+          "wall_s": 8.34,
+          "nvme_avg_rd_mb_s": 1400.0,
+          "hw": {
+            "peak_used_mib": 6791.1,
+            "peak_swap_mib": 397.0,
+            "swap_delta_mib": 0.0,
+            "peak_srv_rss_mib": 6019.4,
+            "srv_hwm_mib": 6019.5,
+            "peak_temp_c": 58.1,
+            "kv_disk_mib": 178.3,
+            "nvme_rd_mib": 11676.1,
+            "nvme_wr_mib": 9.1
+          }
+        },
+        {
+          "depth_name": "late_90pct",
+          "depth_frac": 0.9,
+          "expected": "PULSAR-9504-LATE",
+          "content": "PULSAR-9504-LATE",
+          "reasoning_preview": "",
+          "passed": true,
+          "passed_in_reasoning": true,
+          "prompt_tokens": 10100,
+          "cache_n": 10067,
+          "prompt_n": 33,
+          "completion_tokens": 9,
+          "pp_tok_s": 7.36,
+          "tg_tok_s": 3.01,
+          "ttft_s": 4.56,
+          "wall_s": 7.55,
+          "nvme_avg_rd_mb_s": 1337.1,
+          "hw": {
+            "peak_used_mib": 6744.6,
+            "peak_swap_mib": 397.0,
+            "swap_delta_mib": 0.0,
+            "peak_srv_rss_mib": 6029.5,
+            "srv_hwm_mib": 6029.5,
+            "peak_temp_c": 58.0,
+            "kv_disk_mib": 178.9,
+            "nvme_rd_mib": 10095.2,
+            "nvme_wr_mib": 9.3
+          }
+        }
+      ],
+      "pass_count": 3,
+      "total_probes": 3
+    }
+  ]
+}

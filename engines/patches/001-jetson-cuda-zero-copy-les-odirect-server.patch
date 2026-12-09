@@ -1,0 +1,344 @@
+diff --git a/ggml/src/ggml-cuda/ggml-cuda.cu b/ggml/src/ggml-cuda/ggml-cuda.cu
+index bc8223b..c20554e 100644
+--- a/ggml/src/ggml-cuda/ggml-cuda.cu
++++ b/ggml/src/ggml-cuda/ggml-cuda.cu
+@@ -628,14 +628,20 @@ struct ggml_backend_cuda_buffer_context {
+     int device;
+     void * dev_ptr = nullptr;
+     std::string name;
++    bool is_host_mapped = false;
+ 
+-    ggml_backend_cuda_buffer_context(int device, void * dev_ptr) :
++    ggml_backend_cuda_buffer_context(int device, void * dev_ptr, bool is_host_mapped = false) :
+         device(device), dev_ptr(dev_ptr),
+-        name(GGML_CUDA_NAME + std::to_string(device)) {
++        name(GGML_CUDA_NAME + std::to_string(device) + (is_host_mapped ? "_ZeroCopy" : "")),
++        is_host_mapped(is_host_mapped) {
+     }
+ 
+     ~ggml_backend_cuda_buffer_context() {
+-        CUDA_CHECK(cudaFree(dev_ptr));
++        if (is_host_mapped) {
++            CUDA_CHECK(cudaFreeHost(dev_ptr));
++        } else {
++            CUDA_CHECK(cudaFree(dev_ptr));
++        }
+     }
+ };
+ 
+@@ -686,7 +692,8 @@ static void ggml_backend_cuda_buffer_set_tensor(ggml_backend_buffer_t buffer, gg
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *) buffer->context;
+ 
+     ggml_cuda_set_device(ctx->device);
+-    CUDA_CHECK(cudaMemcpyAsync((char *) tensor->data + offset, data, size, cudaMemcpyHostToDevice, cudaStreamPerThread));
++    CUDA_CHECK(cudaMemcpyAsync((char *) tensor->data + offset, data, size,
++        ctx->is_host_mapped ? cudaMemcpyDefault : cudaMemcpyHostToDevice, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -694,7 +701,8 @@ static void ggml_backend_cuda_buffer_get_tensor(ggml_backend_buffer_t buffer, co
+     ggml_backend_cuda_buffer_context * ctx = (ggml_backend_cuda_buffer_context *) buffer->context;
+ 
+     ggml_cuda_set_device(ctx->device);
+-    CUDA_CHECK(cudaMemcpyAsync(data, (const char *) tensor->data + offset, size, cudaMemcpyDeviceToHost, cudaStreamPerThread));
++    CUDA_CHECK(cudaMemcpyAsync(data, (const char *) tensor->data + offset, size,
++        ctx->is_host_mapped ? cudaMemcpyDefault : cudaMemcpyDeviceToHost, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -704,7 +712,8 @@ static void ggml_backend_cuda_buffer_set_tensor_2d(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemcpy2DAsync(
+-        (char *) tensor->data + offset, stride_tensor, data, stride_data, size, n_copies, cudaMemcpyHostToDevice, cudaStreamPerThread));
++        (char *) tensor->data + offset, stride_tensor, data, stride_data, size, n_copies,
++        ctx->is_host_mapped ? cudaMemcpyDefault : cudaMemcpyHostToDevice, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -714,7 +723,8 @@ static void ggml_backend_cuda_buffer_get_tensor_2d(ggml_backend_buffer_t buffer,
+ 
+     ggml_cuda_set_device(ctx->device);
+     CUDA_CHECK(cudaMemcpy2DAsync(
+-        data, stride_data, (const char *) tensor->data + offset, stride_tensor, size, n_copies, cudaMemcpyDeviceToHost, cudaStreamPerThread));
++        data, stride_data, (const char *) tensor->data + offset, stride_tensor, size, n_copies,
++        ctx->is_host_mapped ? cudaMemcpyDefault : cudaMemcpyDeviceToHost, cudaStreamPerThread));
+     CUDA_CHECK(cudaStreamSynchronize(cudaStreamPerThread));
+ }
+ 
+@@ -773,8 +783,11 @@ static const char * ggml_backend_cuda_buffer_type_get_name(ggml_backend_buffer_t
+     return ctx->name.c_str();
+ }
+ 
++static const char * ggml_backend_cuda_mapped_buffer_type_get_name(ggml_backend_buffer_type_t buft);
++
+ static bool ggml_backend_buft_is_cuda(ggml_backend_buffer_type_t buft) {
+-    return buft->iface.get_name == ggml_backend_cuda_buffer_type_get_name;
++    return buft->iface.get_name == ggml_backend_cuda_buffer_type_get_name
++        || buft->iface.get_name == ggml_backend_cuda_mapped_buffer_type_get_name;
+ }
+ 
+ static ggml_backend_buffer_t ggml_backend_cuda_buffer_type_alloc_buffer(ggml_backend_buffer_type_t buft, size_t size) {
+@@ -819,14 +832,112 @@ static size_t ggml_backend_cuda_buffer_type_get_alloc_size(ggml_backend_buffer_t
+ }
+ 
+ static const ggml_backend_buffer_type_i ggml_backend_cuda_buffer_type_interface = {
+-    /* .get_name         = */ ggml_backend_cuda_buffer_type_get_name,
+-    /* .alloc_buffer     = */ ggml_backend_cuda_buffer_type_alloc_buffer,
+-    /* .get_alignment    = */ ggml_backend_cuda_buffer_type_get_alignment,
+-    /* .get_max_size     = */ NULL, // defaults to SIZE_MAX
+-    /* .get_alloc_size   = */ ggml_backend_cuda_buffer_type_get_alloc_size,
+-    /* .is_host          = */ NULL,
++    /* .get_name            = */ ggml_backend_cuda_buffer_type_get_name,
++    /* .alloc_buffer        = */ ggml_backend_cuda_buffer_type_alloc_buffer,
++    /* .get_alignment       = */ ggml_backend_cuda_buffer_type_get_alignment,
++    /* .get_max_size        = */ NULL, // defaults to SIZE_MAX
++    /* .get_alloc_size      = */ ggml_backend_cuda_buffer_type_get_alloc_size,
++    /* .is_host             = */ NULL,
++    /* .is_host_addressable = */ NULL,
+ };
+ 
++// Zero-copy host-mapped CUDA buffer type for unified-memory devices (e.g. NVIDIA Jetson Orin)
++// Used as alloc_only buft for LES MoE expert slot banks: CPU preadv()/O_DIRECT writes straight
++// into GPU-accessible LPDDR5 memory with zero staging copy and concurrent CPU+GPU access.
++static const char * ggml_backend_cuda_mapped_buffer_type_get_name(ggml_backend_buffer_type_t buft) {
++    ggml_backend_cuda_buffer_type_context * ctx = (ggml_backend_cuda_buffer_type_context *)buft->context;
++    return ctx->name.c_str();
++}
++
++static size_t ggml_backend_cuda_mapped_buffer_type_get_alignment(ggml_backend_buffer_type_t buft) {
++    GGML_UNUSED(buft);
++    return 4096; // page-aligned for Linux O_DIRECT preadv into MoE expert slots
++}
++
++static bool ggml_backend_cuda_mapped_buffer_type_is_host_addressable(ggml_backend_buffer_type_t buft) {
++    GGML_UNUSED(buft);
++    return true;
++}
++
++static ggml_backend_buffer_t ggml_backend_cuda_mapped_buffer_type_alloc_buffer(ggml_backend_buffer_type_t buft, size_t size) {
++    ggml_backend_cuda_buffer_type_context * buft_ctx = (ggml_backend_cuda_buffer_type_context *)buft->context;
++    ggml_cuda_set_device(buft_ctx->device);
++
++    const size_t alloc_size = size > 0 ? size : 4096;
++    unsigned int flags = cudaHostAllocMapped | cudaHostAllocPortable;
++    const char * wc_env = getenv("GGML_CUDA_ZERO_COPY_WC");
++    // Default write-combined ON for write-from-NVMe / read-from-GPU expert slots (91.6 GB/s on Orin Nano Super)
++    if (!wc_env || wc_env[0] !=  0) {
++        flags |= cudaHostAllocWriteCombined;
++    }
++
++    void * host_ptr = nullptr;
++    cudaError_t err = cudaHostAlloc(&host_ptr, alloc_size, flags);
++    if (err != cudaSuccess) {
++        (void)cudaGetLastError();
++        GGML_LOG_ERROR("%s: allocating %.2f MiB zero-copy mapped on device %d failed: %s\n",
++                       __func__, alloc_size / 1024.0 / 1024.0, buft_ctx->device, cudaGetErrorString(err));
++        return nullptr;
++    }
++
++    void * dev_ptr = nullptr;
++    err = cudaHostGetDevicePointer(&dev_ptr, host_ptr, 0);
++    if (err != cudaSuccess || dev_ptr != host_ptr) {
++        (void)cudaGetLastError();
++        GGML_LOG_ERROR("%s: cudaHostGetDevicePointer mismatch on device %d (host=%p dev=%p)\n",
++                       __func__, buft_ctx->device, host_ptr, dev_ptr);
++        cudaFreeHost(host_ptr);
++        return nullptr;
++    }
++
++    GGML_LOG_INFO("%s: allocated %.2f MiB CUDA zero-copy mapped buffer (wc=%d) on device %d at %p\n",
++                  __func__, alloc_size / 1024.0 / 1024.0, (flags & cudaHostAllocWriteCombined) ? 1 : 0,
++                  buft_ctx->device, host_ptr);
++
++    ggml_backend_cuda_buffer_context * ctx = new ggml_backend_cuda_buffer_context(buft_ctx->device, host_ptr, true);
++    return ggml_backend_buffer_init(buft, ggml_backend_cuda_buffer_interface, ctx, size);
++}
++
++static const ggml_backend_buffer_type_i ggml_backend_cuda_mapped_buffer_type_interface = {
++    /* .get_name            = */ ggml_backend_cuda_mapped_buffer_type_get_name,
++    /* .alloc_buffer        = */ ggml_backend_cuda_mapped_buffer_type_alloc_buffer,
++    /* .get_alignment       = */ ggml_backend_cuda_mapped_buffer_type_get_alignment,
++    /* .get_max_size        = */ NULL,
++    /* .get_alloc_size      = */ ggml_backend_cuda_buffer_type_get_alloc_size,
++    /* .is_host             = */ NULL,
++    /* .is_host_addressable = */ ggml_backend_cuda_mapped_buffer_type_is_host_addressable,
++};
++
++static ggml_backend_buffer_type_t ggml_backend_cuda_mapped_buffer_type(int device) {
++    static std::mutex mutex;
++    std::lock_guard<std::mutex> lock(mutex);
++    if (device < 0 || device >= ggml_backend_cuda_get_device_count()) {
++        return nullptr;
++    }
++    static ggml_backend_buffer_type bufts[GGML_CUDA_MAX_DEVICES];
++    static bool initialized[GGML_CUDA_MAX_DEVICES] = { false };
++    if (!initialized[device]) {
++        bufts[device] = {
++            /* .iface   = */ ggml_backend_cuda_mapped_buffer_type_interface,
++            /* .device  = */ ggml_backend_reg_dev_get(ggml_backend_cuda_reg(), device),
++            /* .context = */ new ggml_backend_cuda_buffer_type_context{ device, GGML_CUDA_NAME + std::to_string(device) + "_ZeroCopy" },
++        };
++        initialized[device] = true;
++    }
++    return &bufts[device];
++}
++
++static ggml_backend_buffer_type_t ggml_backend_cuda_reg_buffer_type_alloc_only(size_t device) {
++    if (device >= (size_t) ggml_backend_cuda_get_device_count()) {
++        return nullptr;
++    }
++    cudaDeviceProp prop;
++    if (cudaGetDeviceProperties(&prop, (int) device) != cudaSuccess || !prop.canMapHostMemory) {
++        return nullptr;
++    }
++    return ggml_backend_cuda_mapped_buffer_type((int) device);
++}
++
+ ggml_backend_buffer_type_t ggml_backend_cuda_buffer_type(int device) {
+     static std::mutex mutex;
+     std::lock_guard<std::mutex> lock(mutex);
+@@ -5679,6 +5790,9 @@ static void * ggml_backend_cuda_reg_get_proc_address(ggml_backend_reg_t reg, con
+     if (strcmp(name, "ggml_backend_get_features") == 0) {
+         return (void *)ggml_backend_cuda_get_features;
+     }
++    if (strcmp(name, "ggml_backend_dev_buffer_type_alloc_only") == 0) {
++        return (void *)ggml_backend_cuda_reg_buffer_type_alloc_only;
++    }
+     return nullptr;
+ }
+ 
+diff --git a/src/llama-model.cpp b/src/llama-model.cpp
+index 111718e..3281ae8 100644
+--- a/src/llama-model.cpp
++++ b/src/llama-model.cpp
+@@ -925,6 +925,10 @@ static ggml_backend_buffer_type_t make_alloc_only_buft(ggml_backend_dev_t dev) {
+     auto fn = (ggml_backend_buffer_type_t (*)(size_t))
+         ggml_backend_reg_get_proc_address(reg, "ggml_backend_dev_buffer_type_alloc_only");
+     if (!fn) {
++        ggml_backend_buffer_type_t def = ggml_backend_dev_buffer_type(dev);
++        if (def && ggml_backend_buft_is_host(def)) {
++            return def;
++        }
+         return nullptr;
+     }
+     for (size_t i = 0; i < ggml_backend_reg_dev_count(reg); ++i) {
+diff --git a/src/llama-moe-slot.cpp b/src/llama-moe-slot.cpp
+index 61b79ae..d219eaa 100644
+--- a/src/llama-moe-slot.cpp
++++ b/src/llama-moe-slot.cpp
+@@ -1424,6 +1424,47 @@ struct llama_moe_slot_runtime::impl {
+         return fd;
+     }
+ 
++    static bool linux_odirect_enabled() {
++        static const bool on = [] {
++#if defined(__linux__) && defined(O_DIRECT)
++            const char * d = std::getenv("LLAMA_MOE_O_DIRECT");
++            if (d && *d) {
++                return d[0] != 48; // char zero
++            }
++            const char * nc = std::getenv("LLAMA_MOE_F_NOCACHE");
++            if (nc && *nc && nc[0] != 48) {
++                return true;
++            }
++            return true;
++#else
++            return false;
++#endif
++        }();
++        return on;
++    }
++
++    int fd_for_direct(const std::string & path) {
++#if defined(__linux__) && defined(O_DIRECT)
++        std::lock_guard<std::mutex> lock(fd_mutex);
++        const auto found = fds_direct.find(path);
++        if (found != fds_direct.end()) {
++            return found->second;
++        }
++        const int fd = open(path.c_str(), O_RDONLY | O_CLOEXEC | O_DIRECT);
++        if (fd < 0) {
++            moe_log("O_DIRECT open failed for %s: %s (fallback buffered)", path.c_str(), std::strerror(errno));
++            fds_direct.emplace(path, -1);
++            return -1;
++        }
++        moe_log("O_DIRECT enabled for MoE experts file %s", path.c_str());
++        fds_direct.emplace(path, fd);
++        return fd;
++#else
++        (void) path;
++        return -1;
++#endif
++    }
++
+     // read one contiguous file span into several disjoint buffers, adjusting the iovecs on partial reads
+     void readv_span(int fd, size_t offset, struct iovec * iov, int niov) {
+         {
+@@ -1539,8 +1580,23 @@ struct llama_moe_slot_runtime::impl {
+                 nbytes += b.entry->bytes_per_expert;
+             }
+         }
+-        const int fd = fd_for(path);
+         const size_t offset = base + (size_t) expert * stride;
++        int fd = -1;
++        if (linux_odirect_enabled() && (offset % 512 == 0)) {
++            bool aligned = true;
++            for (int i = 0; i < n; ++i) {
++                if ((((uintptr_t) iov[i].iov_base) & 511u) != 0 || (iov[i].iov_len & 511u) != 0) {
++                    aligned = false;
++                    break;
++                }
++            }
++            if (aligned) {
++                fd = fd_for_direct(path);
++            }
++        }
++        if (fd < 0) {
++            fd = fd_for(path);
++        }
+ 
+         if (mode == 2) {
+             // 记账照做（让上层以为读成功了），但不落盘 —— 用于隔离 I/O 与结构开销。
+@@ -1561,6 +1617,7 @@ struct llama_moe_slot_runtime::impl {
+ 
+         const int64_t t0 = now_ns();
+         readv_span(fd, offset, iov, n);
++        std::atomic_thread_fence(std::memory_order_seq_cst);
+         const int64_t dt = now_ns() - t0;
+         stats.pread_ns.fetch_add(dt, std::memory_order_relaxed);
+         stats.n_bytes.fetch_add(nbytes, std::memory_order_relaxed);
+@@ -1569,7 +1626,7 @@ struct llama_moe_slot_runtime::impl {
+     }
+ 
+     static const uint8_t * host_data(const ggml_tensor * tensor) {
+-        if (!tensor || !tensor->data || (tensor->buffer && !ggml_backend_buffer_is_host(tensor->buffer))) {
++        if (!tensor || !tensor->data || (tensor->buffer && !ggml_backend_buffer_is_host_addressable(tensor->buffer))) {
+             return nullptr;
+         }
+         return (const uint8_t *) tensor->data;
+@@ -2018,6 +2075,7 @@ struct llama_moe_slot_runtime::impl {
+     std::vector<layer_state> layers;
+     std::vector<map_userdata> userdata;
+     std::unordered_map<std::string, int> fds;
++    std::unordered_map<std::string, int> fds_direct;
+     std::mutex fd_mutex;
+     std::mutex io_mutex;
+     io_stats stats;
+diff --git a/tools/server/CMakeLists.txt b/tools/server/CMakeLists.txt
+index 7b4d40d..4bf9d22 100644
+--- a/tools/server/CMakeLists.txt
++++ b/tools/server/CMakeLists.txt
+@@ -74,3 +74,12 @@ target_compile_features(${TARGET_VOXCPM2} PRIVATE cxx_std_17)
+ target_include_directories(${TARGET_VOXCPM2} PRIVATE ${CMAKE_SOURCE_DIR})
+ target_include_directories(${TARGET_VOXCPM2} PRIVATE ${CMAKE_SOURCE_DIR}/vendor/cpp-httplib)
+ target_include_directories(${TARGET_VOXCPM2} PRIVATE ${CMAKE_SOURCE_DIR}/vendor)
++
++# Standalone OpenAI-compatible llama-server executable
++add_executable(llama-server server-oai.cpp server-http.cpp)
++install(TARGETS llama-server RUNTIME)
++target_include_directories(llama-server PRIVATE ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_SOURCE_DIR}/../ui ${CMAKE_SOURCE_DIR}/vendor/cpp-httplib ${CMAKE_SOURCE_DIR}/vendor)
++target_link_libraries(llama-server PRIVATE server-context llama-common cpp-httplib ${CMAKE_THREAD_LIBS_INIT})
++add_dependencies(llama-server llama-ui-assets)
++target_include_directories(llama-server PRIVATE ${CMAKE_BINARY_DIR}/tools/ui)
++target_compile_features(llama-server PRIVATE cxx_std_17)

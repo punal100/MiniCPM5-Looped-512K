@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-12-05T03:57:11.792369",
+  "url": "http://127.0.0.1:8080",
+  "nvme_path": "/home/nvidia/llm-workspace/kv_cache/kvq_tier2.bin",
+  "thinking": true,
+  "gate_d_restore": {
+    "snapshot_filename": "gate_d_512k.bin",
+    "target_tokens": 512000,
+    "haystack_tokens": 511895,
+    "restore_wall_s": 2.818,
+    "server_response": {
+      "id_slot": 0,
+      "filename": "gate_d_512k.bin",
+      "n_restored": 512006,
+      "n_read": 266336709,
+      "timings": {
+        "restore_ms": 2812.494
+      }
+    },
+    "pass_count": 0,
+    "total_probes": 3,
+    "probes": [
+      {
+        "depth_name": "early_12pct_reload",
+        "depth_frac": 0.12,
+        "expected": "QUASAR-3182-EARLY",
+        "content": "",
+        "reasoning_preview": "We need to stop.",
+        "passed": false,
+        "passed_in_reasoning": false,
+        "cache_n": 511930,
+        "prompt_n": 122,
+        "completion_tokens": 6,
+        "tg_tok_s": 1.04,
+        "ttft_s": 26.95,
+        "wall_s": 32.75,
+        "hw": {
+          "peak_used_mib": 7125.1,
+          "peak_swap_mib": 226.2,
+          "swap_delta_mib": 0.2,
+          "peak_srv_rss_mib": 6297.7,
+          "srv_hwm_mib": 6297.7,
+          "peak_temp_c": 56.6,
+          "kv_disk_mib": 8984.7,
+          "nvme_rd_mib": 33989.7,
+          "nvme_wr_mib": 17.3
+        }
+      },
+      {
+        "depth_name": "middle_52pct_reload",
+        "depth_frac": 0.52,
+        "expected": "COMET-6427-MID",
+        "content": "",
+        "reasoning_preview": "We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue? We need to continue",
+        "passed": false,
+        "passed_in_reasoning": false,
+        "cache_n": 512051,
+        "prompt_n": 45,
+        "completion_tokens": 256,
+        "tg_tok_s": 1.25,
+        "ttft_s": 23.9,
+        "wall_s": 228.29,
+        "hw": {
+          "peak_used_mib": 7202.2,
+          "peak_swap_mib": 226.5,
+          "swap_delta_mib": 0.0,
+          "peak_srv_rss_mib": 6343.9,
+          "srv_hwm_mib": 6370.3,
+          "peak_temp_c": 61.1,
+          "kv_disk_mib": 8985.4,
+          "nvme_rd_mib": 92715.8,
+          "nvme_wr_mib": 16.5
+        }
+      },
+      {
+        "depth_name": "late_92pct_reload",
+        "depth_frac": 0.92,
+        "expected": "ZENITH-8915-LATE",
+        "content": "",
+        "reasoning_preview": "We need to continue with the next message. We need to continue with the next message. We need to continue with the next message. We need to continue with the next message. We need to continue with the next message. We need to continue with the next m",
+        "passed": false,
+        "passed_in_reasoning": false,
+        "cache_n": 512095,
+        "prompt_n": 42,
+        "completion_tokens": 256,
+        "tg_tok_s": 1.26,
+        "ttft_s": 27.15,
+        "wall_s": 230.28,
+        "hw": {
+          "peak_used_mib": 7244.2,
+          "peak_swap_mib": 226.2,
+          "swap_delta_mib": 0.0,
+          "peak_srv_rss_mib": 6402.3,
+          "srv_hwm_mib": 6420.1,
+          "peak_temp_c": 61.4,
+          "kv_disk_mib": 8986.3,
+          "nvme_rd_mib": 97930.8,
+          "nvme_wr_mib": 16.7
+        }
+      }
+    ]
+  }
+}

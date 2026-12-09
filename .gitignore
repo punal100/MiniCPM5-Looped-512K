@@ -1,0 +1,101 @@
+# =============================================================================
+# Model Weights & Organized Model Subfolders
+# =============================================================================
+# Ignore everything under models/ (subfolders per family/format, weights, etc.)
+models/*
+!models/.gitkeep
+!models/README.md
+
+# Safety net for model weights & compiled engine artifacts anywhere in the repo
+*.gguf
+*.ggml
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.onnx_data
+*.engine
+*.plan
+*.trt
+*.mlc
+*.exl2
+*.awq
+*.gptq
+*.tflite
+*.pb
+*.h5
+pytorch_model*.bin
+consolidated*.bin
+ggml-model*.bin
+*.loopbin
+*.wspbin
+*.f16ovl
+datasets/rlvr/*.jsonl
+
+# =============================================================================
+# Local Context, Secrets & Environment
+# =============================================================================
+.temp/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# =============================================================================
+# Caches, Downloads & Runtime Logs
+# =============================================================================
+.cache/
+hf_cache/
+huggingface/
+.huggingface/
+*.part
+*.aria2
+logs/
+*.log
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =============================================================================
+# C / C++ / CUDA / CMake Build Artifacts (llama.cpp, TRT-LLM, MLC-LLM)
+# =============================================================================
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.out
+
+# =============================================================================
+# OS & IDE
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

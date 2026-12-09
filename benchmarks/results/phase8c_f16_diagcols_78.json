@@ -1,0 +1,165 @@
+{
+  "exp_id": "phase8c_f16_diagcols_78",
+  "timestamp": "2026-12-05T06:30:35",
+  "suite": "full",
+  "model": "MiniCPM5-15B-A2.5B",
+  "notes": "Stage8C lossless WSP canary f16_diagcols_78",
+  "params": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 1024,
+    "thinking": "auto"
+  },
+  "speed": {
+    "mean_pp_tok_s": 15.075,
+    "mean_tg_tok_s": 10.447,
+    "mean_ttft_ms": 6626.15,
+    "total_wall_s": 379.41,
+    "mean_wall_s": 94.852,
+    "total_completion_tokens": 3650,
+    "total_think_tokens_est": 3415,
+    "mean_think_ratio": 0.898,
+    "draft_acceptance_rate": null
+  },
+  "repeat_curse_global": {
+    "mean_rep_4gram": 0.086,
+    "mean_rep_8gram": 0.03,
+    "cycle_rate": 0.25,
+    "non_termination_rate": 0.75
+  },
+  "quality": {
+    "math": {
+      "passed": 0,
+      "total": 0,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "code": {
+      "passed": 0,
+      "total": 3,
+      "accuracy": 0.0,
+      "wall_s": 323.94
+    },
+    "hallucination": {
+      "passed": 0,
+      "total": 0,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "repeat_curse": {
+      "passed": 1,
+      "total": 1,
+      "accuracy": 1.0,
+      "wall_s": 55.47
+    },
+    "overall_passed": 1,
+    "overall_total": 4,
+    "overall_accuracy": 0.25
+  },
+  "hardware": {
+    "peak_mem_used_mb": 6976.8,
+    "peak_swap_used_mb": 393.8,
+    "max_temp_c": 61.9,
+    "nvme_read_mb": 315593.56,
+    "nvme_avg_read_mb_s": 830.76,
+    "clocks": {
+      "gpu_mhz": 1020.0
+    }
+  },
+  "tasks": [
+    {
+      "id": "code_01",
+      "category": "code",
+      "passed": false,
+      "detail": "NameError: name 'merge_intervals' is not defined",
+      "wall_s": 110.291,
+      "ttft_ms": 8439.2,
+      "pp_tok_s": 11.76,
+      "tg_tok_s": 10.05,
+      "prompt_tokens": 99,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.0614,
+      "rep_8gram": 0.0382,
+      "max_chunk_repeats": 1,
+      "cycle_detected": false,
+      "answer_preview": ""
+    },
+    {
+      "id": "code_03",
+      "category": "code",
+      "passed": false,
+      "detail": "NameError: name 'lex_topo_sort' is not defined",
+      "wall_s": 104.194,
+      "ttft_ms": 6767.5,
+      "pp_tok_s": 15.27,
+      "tg_tok_s": 10.51,
+      "prompt_tokens": 103,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.024,
+      "rep_8gram": 0.0,
+      "max_chunk_repeats": 2,
+      "cycle_detected": false,
+      "answer_preview": ""
+    },
+    {
+      "id": "code_08",
+      "category": "code",
+      "passed": false,
+      "detail": "NameError: name 'TokenBucket' is not defined",
+      "wall_s": 109.454,
+      "ttft_ms": 7495.6,
+      "pp_tok_s": 17.4,
+      "tg_tok_s": 10.04,
+      "prompt_tokens": 130,
+      "completion_tokens": 1024,
+      "think_tokens_est": 1024,
+      "think_ratio": 1.0,
+      "finish_reason": "length",
+      "unclosed_think": true,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.2392,
+      "rep_8gram": 0.0815,
+      "max_chunk_repeats": 3,
+      "cycle_detected": true,
+      "answer_preview": ""
+    },
+    {
+      "id": "rep_04",
+      "category": "repeat_curse",
+      "passed": true,
+      "detail": "got='15' exp='15';cursed=False",
+      "wall_s": 55.469,
+      "ttft_ms": 3802.3,
+      "pp_tok_s": 15.87,
+      "tg_tok_s": 11.19,
+      "prompt_tokens": 60,
+      "completion_tokens": 578,
+      "think_tokens_est": 343,
+      "think_ratio": 0.593,
+      "finish_reason": "stop",
+      "unclosed_think": false,
+      "draft_n": null,
+      "draft_accepted": null,
+      "rep_4gram": 0.0213,
+      "rep_8gram": 0.0,
+      "max_chunk_repeats": 1,
+      "cycle_detected": false,
+      "answer_preview": "\\[\n\\frac1a+\\frac1b=\\frac1{12}\n\\]\n\nMultiply both sides by \\(12ab\\):\n\n\\[\n12b+12a=ab\n\\]\n\nRearrange:\n\n\\[\nab-12a-12b=0\n\\]\n\nAdd \\(144\\) to both sides:\n\n\\[\nab-12a-12b+144=144\n\\]\n\nFactor:\n\n\\[\n(a-12)(b-12)=144\n\\]\n\nSince \\(a,b\\) are positive integers and the equation requires \\(a,b>12\\), let\n\n\\[\nx=a-12,\\qquad"
+    }
+  ]
+}

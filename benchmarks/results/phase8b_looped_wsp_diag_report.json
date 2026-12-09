@@ -1,0 +1,2680 @@
+{
+  "fail_group": {
+    "n_traces": 5,
+    "trace_names": [
+      "diag_code_03",
+      "diag_code_04",
+      "diag_code_07",
+      "diag_code_08",
+      "diag_code_01"
+    ],
+    "total_steps": 2561
+  },
+  "pass_group": {
+    "n_traces": 4,
+    "trace_names": [
+      "diag_code_02",
+      "diag_code_05",
+      "diag_code_06",
+      "diag_code_09"
+    ],
+    "total_steps": 1641
+  },
+  "top_overactive_heads": [
+    {
+      "layer": 21,
+      "head": 26,
+      "fail_late": 0.4186,
+      "fail_mean": 0.3744,
+      "pass_mean": 0.3257,
+      "delta_late": 0.0929,
+      "delta_mean": 0.0487
+    },
+    {
+      "layer": 21,
+      "head": 30,
+      "fail_late": 0.6829,
+      "fail_mean": 0.6429,
+      "pass_mean": 0.5918,
+      "delta_late": 0.0912,
+      "delta_mean": 0.0511
+    },
+    {
+      "layer": 23,
+      "head": 9,
+      "fail_late": 0.4319,
+      "fail_mean": 0.408,
+      "pass_mean": 0.346,
+      "delta_late": 0.0859,
+      "delta_mean": 0.062
+    },
+    {
+      "layer": 17,
+      "head": 20,
+      "fail_late": 0.484,
+      "fail_mean": 0.445,
+      "pass_mean": 0.3989,
+      "delta_late": 0.0852,
+      "delta_mean": 0.0461
+    },
+    {
+      "layer": 21,
+      "head": 24,
+      "fail_late": 0.5534,
+      "fail_mean": 0.5126,
+      "pass_mean": 0.4691,
+      "delta_late": 0.0843,
+      "delta_mean": 0.0435
+    },
+    {
+      "layer": 20,
+      "head": 7,
+      "fail_late": 0.5441,
+      "fail_mean": 0.5026,
+      "pass_mean": 0.4613,
+      "delta_late": 0.0827,
+      "delta_mean": 0.0413
+    },
+    {
+      "layer": 22,
+      "head": 8,
+      "fail_late": 0.5319,
+      "fail_mean": 0.5035,
+      "pass_mean": 0.4496,
+      "delta_late": 0.0823,
+      "delta_mean": 0.0539
+    },
+    {
+      "layer": 20,
+      "head": 8,
+      "fail_late": 0.5604,
+      "fail_mean": 0.5275,
+      "pass_mean": 0.4793,
+      "delta_late": 0.0811,
+      "delta_mean": 0.0482
+    },
+    {
+      "layer": 21,
+      "head": 23,
+      "fail_late": 0.5875,
+      "fail_mean": 0.536,
+      "pass_mean": 0.5065,
+      "delta_late": 0.0809,
+      "delta_mean": 0.0295
+    },
+    {
+      "layer": 20,
+      "head": 9,
+      "fail_late": 0.5164,
+      "fail_mean": 0.4802,
+      "pass_mean": 0.4383,
+      "delta_late": 0.0781,
+      "delta_mean": 0.0419
+    },
+    {
+      "layer": 20,
+      "head": 10,
+      "fail_late": 0.5137,
+      "fail_mean": 0.4793,
+      "pass_mean": 0.4408,
+      "delta_late": 0.0729,
+      "delta_mean": 0.0385
+    },
+    {
+      "layer": 17,
+      "head": 19,
+      "fail_late": 0.533,
+      "fail_mean": 0.4964,
+      "pass_mean": 0.462,
+      "delta_late": 0.071,
+      "delta_mean": 0.0344
+    },
+    {
+      "layer": 20,
+      "head": 14,
+      "fail_late": 0.5373,
+      "fail_mean": 0.5174,
+      "pass_mean": 0.4664,
+      "delta_late": 0.0709,
+      "delta_mean": 0.0511
+    },
+    {
+      "layer": 22,
+      "head": 12,
+      "fail_late": 0.372,
+      "fail_mean": 0.3416,
+      "pass_mean": 0.3025,
+      "delta_late": 0.0696,
+      "delta_mean": 0.0392
+    },
+    {
+      "layer": 23,
+      "head": 6,
+      "fail_late": 0.4867,
+      "fail_mean": 0.4647,
+      "pass_mean": 0.4183,
+      "delta_late": 0.0684,
+      "delta_mean": 0.0464
+    },
+    {
+      "layer": 23,
+      "head": 5,
+      "fail_late": 0.387,
+      "fail_mean": 0.3708,
+      "pass_mean": 0.3199,
+      "delta_late": 0.0671,
+      "delta_mean": 0.0509
+    },
+    {
+      "layer": 22,
+      "head": 2,
+      "fail_late": 0.3673,
+      "fail_mean": 0.3468,
+      "pass_mean": 0.3002,
+      "delta_late": 0.067,
+      "delta_mean": 0.0465
+    },
+    {
+      "layer": 23,
+      "head": 3,
+      "fail_late": 0.6274,
+      "fail_mean": 0.5975,
+      "pass_mean": 0.5615,
+      "delta_late": 0.0659,
+      "delta_mean": 0.036
+    },
+    {
+      "layer": 23,
+      "head": 12,
+      "fail_late": 0.4293,
+      "fail_mean": 0.4106,
+      "pass_mean": 0.3636,
+      "delta_late": 0.0658,
+      "delta_mean": 0.0471
+    },
+    {
+      "layer": 23,
+      "head": 4,
+      "fail_late": 0.4043,
+      "fail_mean": 0.3873,
+      "pass_mean": 0.3397,
+      "delta_late": 0.0646,
+      "delta_mean": 0.0475
+    },
+    {
+      "layer": 22,
+      "head": 9,
+      "fail_late": 0.3753,
+      "fail_mean": 0.3408,
+      "pass_mean": 0.3122,
+      "delta_late": 0.0631,
+      "delta_mean": 0.0286
+    },
+    {
+      "layer": 20,
+      "head": 22,
+      "fail_late": 0.5685,
+      "fail_mean": 0.554,
+      "pass_mean": 0.5055,
+      "delta_late": 0.063,
+      "delta_mean": 0.0485
+    },
+    {
+      "layer": 20,
+      "head": 3,
+      "fail_late": 0.5387,
+      "fail_mean": 0.5079,
+      "pass_mean": 0.477,
+      "delta_late": 0.0618,
+      "delta_mean": 0.0309
+    },
+    {
+      "layer": 20,
+      "head": 2,
+      "fail_late": 0.4892,
+      "fail_mean": 0.4568,
+      "pass_mean": 0.4278,
+      "delta_late": 0.0615,
+      "delta_mean": 0.029
+    },
+    {
+      "layer": 16,
+      "head": 17,
+      "fail_late": 0.3804,
+      "fail_mean": 0.3546,
+      "pass_mean": 0.3201,
+      "delta_late": 0.0603,
+      "delta_mean": 0.0345
+    },
+    {
+      "layer": 27,
+      "head": 26,
+      "fail_late": 0.4111,
+      "fail_mean": 0.3963,
+      "pass_mean": 0.3511,
+      "delta_late": 0.06,
+      "delta_mean": 0.0452
+    },
+    {
+      "layer": 21,
+      "head": 31,
+      "fail_late": 0.4777,
+      "fail_mean": 0.4578,
+      "pass_mean": 0.4179,
+      "delta_late": 0.0599,
+      "delta_mean": 0.04
+    },
+    {
+      "layer": 24,
+      "head": 21,
+      "fail_late": 0.5676,
+      "fail_mean": 0.5521,
+      "pass_mean": 0.5077,
+      "delta_late": 0.0599,
+      "delta_mean": 0.0444
+    },
+    {
+      "layer": 20,
+      "head": 11,
+      "fail_late": 0.4987,
+      "fail_mean": 0.4787,
+      "pass_mean": 0.4397,
+      "delta_late": 0.059,
+      "delta_mean": 0.039
+    },
+    {
+      "layer": 16,
+      "head": 6,
+      "fail_late": 0.4054,
+      "fail_mean": 0.3734,
+      "pass_mean": 0.3466,
+      "delta_late": 0.0587,
+      "delta_mean": 0.0268
+    },
+    {
+      "layer": 23,
+      "head": 1,
+      "fail_late": 0.4621,
+      "fail_mean": 0.4461,
+      "pass_mean": 0.4036,
+      "delta_late": 0.0586,
+      "delta_mean": 0.0425
+    },
+    {
+      "layer": 20,
+      "head": 6,
+      "fail_late": 0.4711,
+      "fail_mean": 0.4431,
+      "pass_mean": 0.4128,
+      "delta_late": 0.0583,
+      "delta_mean": 0.0302
+    }
+  ],
+  "top_underactive_heads": [
+    {
+      "layer": 27,
+      "head": 24,
+      "fail_late": 0.2483,
+      "fail_mean": 0.2514,
+      "pass_mean": 0.2896,
+      "delta_late": -0.0412,
+      "delta_mean": -0.0382
+    },
+    {
+      "layer": 27,
+      "head": 20,
+      "fail_late": 0.2903,
+      "fail_mean": 0.2895,
+      "pass_mean": 0.33,
+      "delta_late": -0.0397,
+      "delta_mean": -0.0405
+    },
+    {
+      "layer": 27,
+      "head": 21,
+      "fail_late": 0.1727,
+      "fail_mean": 0.1778,
+      "pass_mean": 0.2119,
+      "delta_late": -0.0392,
+      "delta_mean": -0.0341
+    },
+    {
+      "layer": 26,
+      "head": 30,
+      "fail_late": 0.3608,
+      "fail_mean": 0.3658,
+      "pass_mean": 0.3982,
+      "delta_late": -0.0374,
+      "delta_mean": -0.0324
+    },
+    {
+      "layer": 27,
+      "head": 23,
+      "fail_late": 0.3017,
+      "fail_mean": 0.3067,
+      "pass_mean": 0.3389,
+      "delta_late": -0.0372,
+      "delta_mean": -0.0322
+    },
+    {
+      "layer": 25,
+      "head": 19,
+      "fail_late": 0.2835,
+      "fail_mean": 0.2908,
+      "pass_mean": 0.3141,
+      "delta_late": -0.0307,
+      "delta_mean": -0.0233
+    },
+    {
+      "layer": 21,
+      "head": 16,
+      "fail_late": 0.2663,
+      "fail_mean": 0.2612,
+      "pass_mean": 0.2966,
+      "delta_late": -0.0303,
+      "delta_mean": -0.0354
+    },
+    {
+      "layer": 27,
+      "head": 31,
+      "fail_late": 0.3791,
+      "fail_mean": 0.38,
+      "pass_mean": 0.4091,
+      "delta_late": -0.0299,
+      "delta_mean": -0.0291
+    },
+    {
+      "layer": 21,
+      "head": 9,
+      "fail_late": 0.1949,
+      "fail_mean": 0.1991,
+      "pass_mean": 0.2176,
+      "delta_late": -0.0227,
+      "delta_mean": -0.0185
+    },
+    {
+      "layer": 21,
+      "head": 25,
+      "fail_late": 0.3549,
+      "fail_mean": 0.3551,
+      "pass_mean": 0.3775,
+      "delta_late": -0.0226,
+      "delta_mean": -0.0224
+    },
+    {
+      "layer": 21,
+      "head": 5,
+      "fail_late": 0.3018,
+      "fail_mean": 0.3,
+      "pass_mean": 0.3241,
+      "delta_late": -0.0223,
+      "delta_mean": -0.0241
+    },
+    {
+      "layer": 20,
+      "head": 23,
+      "fail_late": 0.2202,
+      "fail_mean": 0.241,
+      "pass_mean": 0.2425,
+      "delta_late": -0.0223,
+      "delta_mean": -0.0015
+    },
+    {
+      "layer": 27,
+      "head": 19,
+      "fail_late": 0.2689,
+      "fail_mean": 0.2685,
+      "pass_mean": 0.2909,
+      "delta_late": -0.022,
+      "delta_mean": -0.0224
+    },
+    {
+      "layer": 25,
+      "head": 21,
+      "fail_late": 0.2887,
+      "fail_mean": 0.2813,
+      "pass_mean": 0.3086,
+      "delta_late": -0.0199,
+      "delta_mean": -0.0273
+    },
+    {
+      "layer": 25,
+      "head": 27,
+      "fail_late": 0.2696,
+      "fail_mean": 0.2706,
+      "pass_mean": 0.2892,
+      "delta_late": -0.0196,
+      "delta_mean": -0.0186
+    },
+    {
+      "layer": 27,
+      "head": 22,
+      "fail_late": 0.2757,
+      "fail_mean": 0.2723,
+      "pass_mean": 0.2932,
+      "delta_late": -0.0174,
+      "delta_mean": -0.0208
+    }
+  ],
+  "layers": [
+    {
+      "layer": 0,
+      "cos_fail_late": 0.60333,
+      "cos_pass_mean": 0.60148,
+      "cos_delta": 0.00184,
+      "shexp_l2_fail": 0.0,
+      "shexp_l2_pass": 0.0,
+      "shexp_ratio": 0.0,
+      "shexp_to_moe_fail": 0.0,
+      "router_ent_delta": 0.0,
+      "top_excess_out_ch": []
+    },
+    {
+      "layer": 1,
+      "cos_fail_late": 0.61865,
+      "cos_pass_mean": 0.60774,
+      "cos_delta": 0.01091,
+      "shexp_l2_fail": 0.4149,
+      "shexp_l2_pass": 0.4388,
+      "shexp_ratio": 0.9454,
+      "shexp_to_moe_fail": 0.7622,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 623,
+          "fail_rate": 0.0132,
+          "pass_rate": 0.0095,
+          "excess": 0.0037,
+          "signed": 0.0035
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.0052,
+          "pass_rate": 0.0025,
+          "excess": 0.0027,
+          "signed": 0.004
+        },
+        {
+          "ch": 1969,
+          "fail_rate": 0.0054,
+          "pass_rate": 0.0032,
+          "excess": 0.0022,
+          "signed": 0.0054
+        },
+        {
+          "ch": 1004,
+          "fail_rate": 0.0369,
+          "pass_rate": 0.0355,
+          "excess": 0.0014,
+          "signed": -0.0369
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.0009,
+          "pass_rate": 0.0003,
+          "excess": 0.0006,
+          "signed": 0.0009
+        },
+        {
+          "ch": 797,
+          "fail_rate": 0.0009,
+          "pass_rate": 0.0003,
+          "excess": 0.0006,
+          "signed": 0.0009
+        },
+        {
+          "ch": 1827,
+          "fail_rate": 0.0008,
+          "pass_rate": 0.0004,
+          "excess": 0.0004,
+          "signed": 0.0008
+        },
+        {
+          "ch": 663,
+          "fail_rate": 0.0091,
+          "pass_rate": 0.0088,
+          "excess": 0.0003,
+          "signed": 0.0091
+        }
+      ]
+    },
+    {
+      "layer": 2,
+      "cos_fail_late": 0.65435,
+      "cos_pass_mean": 0.64214,
+      "cos_delta": 0.01221,
+      "shexp_l2_fail": 0.2403,
+      "shexp_l2_pass": 0.2397,
+      "shexp_ratio": 1.0025,
+      "shexp_to_moe_fail": 0.5013,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 0.0916,
+          "pass_rate": 0.084,
+          "excess": 0.0077,
+          "signed": 0.0865
+        },
+        {
+          "ch": 1392,
+          "fail_rate": 0.0232,
+          "pass_rate": 0.0183,
+          "excess": 0.0049,
+          "signed": 0.0232
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.0628,
+          "pass_rate": 0.058,
+          "excess": 0.0048,
+          "signed": -0.0628
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.049,
+          "pass_rate": 0.0458,
+          "excess": 0.0031,
+          "signed": 0.0489
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 0.0172,
+          "pass_rate": 0.0157,
+          "excess": 0.0015,
+          "signed": 0.0158
+        },
+        {
+          "ch": 623,
+          "fail_rate": 0.0072,
+          "pass_rate": 0.0057,
+          "excess": 0.0015,
+          "signed": -0.0072
+        },
+        {
+          "ch": 2044,
+          "fail_rate": 0.0073,
+          "pass_rate": 0.006,
+          "excess": 0.0013,
+          "signed": 0.0073
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.0008,
+          "pass_rate": 0.0,
+          "excess": 0.0008,
+          "signed": -0.0008
+        }
+      ]
+    },
+    {
+      "layer": 3,
+      "cos_fail_late": 0.65859,
+      "cos_pass_mean": 0.64826,
+      "cos_delta": 0.01033,
+      "shexp_l2_fail": 0.5993,
+      "shexp_l2_pass": 0.6368,
+      "shexp_ratio": 0.9411,
+      "shexp_to_moe_fail": 1.1306,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 1563,
+          "fail_rate": 0.0768,
+          "pass_rate": 0.066,
+          "excess": 0.0109,
+          "signed": -0.0768
+        },
+        {
+          "ch": 778,
+          "fail_rate": 0.0498,
+          "pass_rate": 0.0489,
+          "excess": 0.0009,
+          "signed": -0.0498
+        },
+        {
+          "ch": 623,
+          "fail_rate": 0.0029,
+          "pass_rate": 0.0022,
+          "excess": 0.0007,
+          "signed": -0.0029
+        },
+        {
+          "ch": 2044,
+          "fail_rate": 0.002,
+          "pass_rate": 0.0018,
+          "excess": 0.0002,
+          "signed": 0.002
+        },
+        {
+          "ch": 1816,
+          "fail_rate": 0.0006,
+          "pass_rate": 0.0003,
+          "excess": 0.0002,
+          "signed": 0.0006
+        },
+        {
+          "ch": 1371,
+          "fail_rate": 0.0009,
+          "pass_rate": 0.0008,
+          "excess": 0.0001,
+          "signed": 0.0009
+        },
+        {
+          "ch": 797,
+          "fail_rate": 0.0001,
+          "pass_rate": 0.0001,
+          "excess": -0.0,
+          "signed": 0.0001
+        },
+        {
+          "ch": 616,
+          "fail_rate": 0.0005,
+          "pass_rate": 0.0006,
+          "excess": -0.0001,
+          "signed": 0.0005
+        }
+      ]
+    },
+    {
+      "layer": 4,
+      "cos_fail_late": 0.61102,
+      "cos_pass_mean": 0.60926,
+      "cos_delta": 0.00176,
+      "shexp_l2_fail": 0.7091,
+      "shexp_l2_pass": 0.6944,
+      "shexp_ratio": 1.0212,
+      "shexp_to_moe_fail": 0.6648,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 0.3426,
+          "pass_rate": 0.3212,
+          "excess": 0.0214,
+          "signed": 0.3382
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.1045,
+          "pass_rate": 0.0945,
+          "excess": 0.01,
+          "signed": 0.1045
+        },
+        {
+          "ch": 623,
+          "fail_rate": 0.0269,
+          "pass_rate": 0.0174,
+          "excess": 0.0096,
+          "signed": -0.0269
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.1242,
+          "pass_rate": 0.1171,
+          "excess": 0.0071,
+          "signed": 0.1242
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.1109,
+          "pass_rate": 0.1055,
+          "excess": 0.0054,
+          "signed": -0.1109
+        },
+        {
+          "ch": 1563,
+          "fail_rate": 0.0118,
+          "pass_rate": 0.0106,
+          "excess": 0.0012,
+          "signed": -0.0118
+        },
+        {
+          "ch": 616,
+          "fail_rate": 0.1195,
+          "pass_rate": 0.1185,
+          "excess": 0.001,
+          "signed": 0.1195
+        },
+        {
+          "ch": 1004,
+          "fail_rate": 0.0008,
+          "pass_rate": 0.0,
+          "excess": 0.0008,
+          "signed": -0.0007
+        }
+      ]
+    },
+    {
+      "layer": 5,
+      "cos_fail_late": 0.63775,
+      "cos_pass_mean": 0.63607,
+      "cos_delta": 0.00169,
+      "shexp_l2_fail": 0.8218,
+      "shexp_l2_pass": 0.8388,
+      "shexp_ratio": 0.9797,
+      "shexp_to_moe_fail": 0.9058,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 225,
+          "fail_rate": 0.1361,
+          "pass_rate": 0.1281,
+          "excess": 0.0081,
+          "signed": 0.1361
+        },
+        {
+          "ch": 778,
+          "fail_rate": 0.0204,
+          "pass_rate": 0.0156,
+          "excess": 0.0047,
+          "signed": -0.0204
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.3449,
+          "pass_rate": 0.3408,
+          "excess": 0.0041,
+          "signed": 0.2904
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.0165,
+          "pass_rate": 0.0124,
+          "excess": 0.0041,
+          "signed": 0.0165
+        },
+        {
+          "ch": 1911,
+          "fail_rate": 0.005,
+          "pass_rate": 0.0027,
+          "excess": 0.0024,
+          "signed": -0.0017
+        },
+        {
+          "ch": 616,
+          "fail_rate": 0.0142,
+          "pass_rate": 0.012,
+          "excess": 0.0022,
+          "signed": 0.0142
+        },
+        {
+          "ch": 35,
+          "fail_rate": 0.0022,
+          "pass_rate": 0.0,
+          "excess": 0.0022,
+          "signed": 0.0019
+        },
+        {
+          "ch": 1654,
+          "fail_rate": 0.0011,
+          "pass_rate": 0.0,
+          "excess": 0.0011,
+          "signed": -0.0005
+        }
+      ]
+    },
+    {
+      "layer": 6,
+      "cos_fail_late": 0.60892,
+      "cos_pass_mean": 0.61182,
+      "cos_delta": -0.0029,
+      "shexp_l2_fail": 0.8521,
+      "shexp_l2_pass": 0.8796,
+      "shexp_ratio": 0.9687,
+      "shexp_to_moe_fail": 0.7101,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 0.3748,
+          "pass_rate": 0.3608,
+          "excess": 0.014,
+          "signed": 0.3616
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.0306,
+          "pass_rate": 0.0206,
+          "excess": 0.01,
+          "signed": 0.0306
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.1195,
+          "pass_rate": 0.1099,
+          "excess": 0.0096,
+          "signed": 0.1195
+        },
+        {
+          "ch": 191,
+          "fail_rate": 0.0036,
+          "pass_rate": 0.0015,
+          "excess": 0.002,
+          "signed": -0.0036
+        },
+        {
+          "ch": 1969,
+          "fail_rate": 0.0162,
+          "pass_rate": 0.0144,
+          "excess": 0.0018,
+          "signed": 0.0162
+        },
+        {
+          "ch": 662,
+          "fail_rate": 0.0017,
+          "pass_rate": 0.0,
+          "excess": 0.0017,
+          "signed": 0.0017
+        },
+        {
+          "ch": 1622,
+          "fail_rate": 0.0013,
+          "pass_rate": 0.0,
+          "excess": 0.0013,
+          "signed": -0.0013
+        },
+        {
+          "ch": 820,
+          "fail_rate": 0.0013,
+          "pass_rate": 0.0,
+          "excess": 0.0013,
+          "signed": 0.0013
+        }
+      ]
+    },
+    {
+      "layer": 7,
+      "cos_fail_late": 0.60062,
+      "cos_pass_mean": 0.60098,
+      "cos_delta": -0.00037,
+      "shexp_l2_fail": 0.9212,
+      "shexp_l2_pass": 0.9403,
+      "shexp_ratio": 0.9797,
+      "shexp_to_moe_fail": 0.691,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 191,
+          "fail_rate": 0.006,
+          "pass_rate": 0.0,
+          "excess": 0.006,
+          "signed": -0.006
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.1384,
+          "pass_rate": 0.1326,
+          "excess": 0.0057,
+          "signed": 0.1384
+        },
+        {
+          "ch": 1265,
+          "fail_rate": 0.0085,
+          "pass_rate": 0.0048,
+          "excess": 0.0037,
+          "signed": 0.0076
+        },
+        {
+          "ch": 1873,
+          "fail_rate": 0.0322,
+          "pass_rate": 0.0289,
+          "excess": 0.0033,
+          "signed": -0.0322
+        },
+        {
+          "ch": 1462,
+          "fail_rate": 0.003,
+          "pass_rate": 0.0,
+          "excess": 0.003,
+          "signed": -0.0002
+        },
+        {
+          "ch": 1754,
+          "fail_rate": 0.0965,
+          "pass_rate": 0.0938,
+          "excess": 0.0027,
+          "signed": 0.0954
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.0292,
+          "pass_rate": 0.027,
+          "excess": 0.0023,
+          "signed": 0.0291
+        },
+        {
+          "ch": 937,
+          "fail_rate": 0.0502,
+          "pass_rate": 0.048,
+          "excess": 0.0022,
+          "signed": -0.0238
+        }
+      ]
+    },
+    {
+      "layer": 8,
+      "cos_fail_late": 0.58235,
+      "cos_pass_mean": 0.59421,
+      "cos_delta": -0.01186,
+      "shexp_l2_fail": 1.0102,
+      "shexp_l2_pass": 1.0752,
+      "shexp_ratio": 0.9395,
+      "shexp_to_moe_fail": 0.5946,
+      "router_ent_delta": -0.0001,
+      "top_excess_out_ch": [
+        {
+          "ch": 651,
+          "fail_rate": 0.0203,
+          "pass_rate": 0.0136,
+          "excess": 0.0067,
+          "signed": 0.0203
+        },
+        {
+          "ch": 1087,
+          "fail_rate": 0.0144,
+          "pass_rate": 0.009,
+          "excess": 0.0054,
+          "signed": 0.004
+        },
+        {
+          "ch": 1816,
+          "fail_rate": 0.0529,
+          "pass_rate": 0.05,
+          "excess": 0.0028,
+          "signed": 0.0424
+        },
+        {
+          "ch": 963,
+          "fail_rate": 0.0369,
+          "pass_rate": 0.0356,
+          "excess": 0.0014,
+          "signed": 0.0369
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.012,
+          "pass_rate": 0.0109,
+          "excess": 0.0011,
+          "signed": -0.0078
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.009,
+          "pass_rate": 0.0079,
+          "excess": 0.0011,
+          "signed": -0.0054
+        },
+        {
+          "ch": 1582,
+          "fail_rate": 0.0007,
+          "pass_rate": 0.0,
+          "excess": 0.0007,
+          "signed": -0.0007
+        },
+        {
+          "ch": 258,
+          "fail_rate": 0.0015,
+          "pass_rate": 0.0011,
+          "excess": 0.0004,
+          "signed": 0.0003
+        }
+      ]
+    },
+    {
+      "layer": 9,
+      "cos_fail_late": 0.6145,
+      "cos_pass_mean": 0.62193,
+      "cos_delta": -0.00742,
+      "shexp_l2_fail": 1.3041,
+      "shexp_l2_pass": 1.2848,
+      "shexp_ratio": 1.015,
+      "shexp_to_moe_fail": 0.6531,
+      "router_ent_delta": -0.0004,
+      "top_excess_out_ch": [
+        {
+          "ch": 1729,
+          "fail_rate": 0.2028,
+          "pass_rate": 0.1937,
+          "excess": 0.0091,
+          "signed": -0.2009
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.1366,
+          "pass_rate": 0.1302,
+          "excess": 0.0063,
+          "signed": 0.1366
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.3103,
+          "pass_rate": 0.3044,
+          "excess": 0.0059,
+          "signed": 0.1767
+        },
+        {
+          "ch": 1230,
+          "fail_rate": 0.0049,
+          "pass_rate": 0.0,
+          "excess": 0.0049,
+          "signed": -0.0049
+        },
+        {
+          "ch": 1650,
+          "fail_rate": 0.0048,
+          "pass_rate": 0.0,
+          "excess": 0.0048,
+          "signed": 0.0048
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.0154,
+          "pass_rate": 0.0109,
+          "excess": 0.0046,
+          "signed": 0.009
+        },
+        {
+          "ch": 230,
+          "fail_rate": 0.0043,
+          "pass_rate": 0.0,
+          "excess": 0.0043,
+          "signed": 0.0043
+        },
+        {
+          "ch": 820,
+          "fail_rate": 0.0322,
+          "pass_rate": 0.0289,
+          "excess": 0.0033,
+          "signed": 0.0322
+        }
+      ]
+    },
+    {
+      "layer": 10,
+      "cos_fail_late": 0.61786,
+      "cos_pass_mean": 0.62512,
+      "cos_delta": -0.00726,
+      "shexp_l2_fail": 1.3151,
+      "shexp_l2_pass": 1.3317,
+      "shexp_ratio": 0.9875,
+      "shexp_to_moe_fail": 0.6172,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 35,
+          "fail_rate": 0.03,
+          "pass_rate": 0.0134,
+          "excess": 0.0166,
+          "signed": 0.0272
+        },
+        {
+          "ch": 1087,
+          "fail_rate": 0.067,
+          "pass_rate": 0.0519,
+          "excess": 0.0152,
+          "signed": 0.0559
+        },
+        {
+          "ch": 939,
+          "fail_rate": 0.0081,
+          "pass_rate": 0.0,
+          "excess": 0.0081,
+          "signed": -0.0064
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 0.2247,
+          "pass_rate": 0.2169,
+          "excess": 0.0078,
+          "signed": -0.2244
+        },
+        {
+          "ch": 890,
+          "fail_rate": 0.0074,
+          "pass_rate": 0.0,
+          "excess": 0.0074,
+          "signed": -0.0049
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.0199,
+          "pass_rate": 0.0144,
+          "excess": 0.0054,
+          "signed": 0.0193
+        },
+        {
+          "ch": 1911,
+          "fail_rate": 0.012,
+          "pass_rate": 0.0071,
+          "excess": 0.0049,
+          "signed": -0.0088
+        },
+        {
+          "ch": 945,
+          "fail_rate": 0.016,
+          "pass_rate": 0.012,
+          "excess": 0.004,
+          "signed": -0.016
+        }
+      ]
+    },
+    {
+      "layer": 11,
+      "cos_fail_late": 0.60751,
+      "cos_pass_mean": 0.61895,
+      "cos_delta": -0.01144,
+      "shexp_l2_fail": 1.4982,
+      "shexp_l2_pass": 1.5116,
+      "shexp_ratio": 0.9911,
+      "shexp_to_moe_fail": 0.6084,
+      "router_ent_delta": -0.0002,
+      "top_excess_out_ch": [
+        {
+          "ch": 225,
+          "fail_rate": 0.0948,
+          "pass_rate": 0.0682,
+          "excess": 0.0266,
+          "signed": 0.0945
+        },
+        {
+          "ch": 364,
+          "fail_rate": 0.0182,
+          "pass_rate": 0.0,
+          "excess": 0.0182,
+          "signed": -0.0106
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.4542,
+          "pass_rate": 0.439,
+          "excess": 0.0152,
+          "signed": -0.1019
+        },
+        {
+          "ch": 1147,
+          "fail_rate": 0.0139,
+          "pass_rate": 0.0,
+          "excess": 0.0139,
+          "signed": -0.0087
+        },
+        {
+          "ch": 1827,
+          "fail_rate": 0.0491,
+          "pass_rate": 0.0357,
+          "excess": 0.0135,
+          "signed": 0.0464
+        },
+        {
+          "ch": 1816,
+          "fail_rate": 0.0122,
+          "pass_rate": 0.0,
+          "excess": 0.0122,
+          "signed": 0.0073
+        },
+        {
+          "ch": 1678,
+          "fail_rate": 0.012,
+          "pass_rate": 0.0,
+          "excess": 0.012,
+          "signed": -0.0115
+        },
+        {
+          "ch": 651,
+          "fail_rate": 0.0326,
+          "pass_rate": 0.0254,
+          "excess": 0.0072,
+          "signed": 0.0325
+        }
+      ]
+    },
+    {
+      "layer": 12,
+      "cos_fail_late": 0.64531,
+      "cos_pass_mean": 0.64402,
+      "cos_delta": 0.00129,
+      "shexp_l2_fail": 1.9377,
+      "shexp_l2_pass": 1.8715,
+      "shexp_ratio": 1.0353,
+      "shexp_to_moe_fail": 0.6537,
+      "router_ent_delta": -0.0016,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 0.5838,
+          "pass_rate": 0.5186,
+          "excess": 0.0652,
+          "signed": -0.3956
+        },
+        {
+          "ch": 1816,
+          "fail_rate": 0.0343,
+          "pass_rate": 0.0245,
+          "excess": 0.0098,
+          "signed": -0.0285
+        },
+        {
+          "ch": 131,
+          "fail_rate": 0.0097,
+          "pass_rate": 0.0,
+          "excess": 0.0097,
+          "signed": -0.0097
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.0793,
+          "pass_rate": 0.0713,
+          "excess": 0.0079,
+          "signed": 0.0793
+        },
+        {
+          "ch": 1819,
+          "fail_rate": 0.007,
+          "pass_rate": 0.0,
+          "excess": 0.007,
+          "signed": -0.0009
+        },
+        {
+          "ch": 556,
+          "fail_rate": 0.0154,
+          "pass_rate": 0.0087,
+          "excess": 0.0066,
+          "signed": 0.0154
+        },
+        {
+          "ch": 1409,
+          "fail_rate": 0.0187,
+          "pass_rate": 0.0126,
+          "excess": 0.0061,
+          "signed": 0.0187
+        },
+        {
+          "ch": 1754,
+          "fail_rate": 0.0214,
+          "pass_rate": 0.0156,
+          "excess": 0.0059,
+          "signed": -0.0012
+        }
+      ]
+    },
+    {
+      "layer": 13,
+      "cos_fail_late": 0.64952,
+      "cos_pass_mean": 0.65008,
+      "cos_delta": -0.00056,
+      "shexp_l2_fail": 1.8749,
+      "shexp_l2_pass": 1.8212,
+      "shexp_ratio": 1.0295,
+      "shexp_to_moe_fail": 0.5861,
+      "router_ent_delta": -0.0016,
+      "top_excess_out_ch": [
+        {
+          "ch": 1729,
+          "fail_rate": 0.3666,
+          "pass_rate": 0.3231,
+          "excess": 0.0435,
+          "signed": -0.3665
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.8237,
+          "pass_rate": 0.7837,
+          "excess": 0.04,
+          "signed": -0.6462
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.0547,
+          "pass_rate": 0.0378,
+          "excess": 0.0169,
+          "signed": 0.0523
+        },
+        {
+          "ch": 1754,
+          "fail_rate": 0.0898,
+          "pass_rate": 0.0794,
+          "excess": 0.0103,
+          "signed": -0.07
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.0749,
+          "pass_rate": 0.0673,
+          "excess": 0.0076,
+          "signed": 0.0697
+        },
+        {
+          "ch": 1184,
+          "fail_rate": 0.0054,
+          "pass_rate": 0.0,
+          "excess": 0.0054,
+          "signed": -0.0054
+        },
+        {
+          "ch": 1819,
+          "fail_rate": 0.0217,
+          "pass_rate": 0.0166,
+          "excess": 0.0052,
+          "signed": -0.0216
+        },
+        {
+          "ch": 1087,
+          "fail_rate": 0.0414,
+          "pass_rate": 0.0367,
+          "excess": 0.0047,
+          "signed": 0.0363
+        }
+      ]
+    },
+    {
+      "layer": 14,
+      "cos_fail_late": 0.67757,
+      "cos_pass_mean": 0.67672,
+      "cos_delta": 0.00085,
+      "shexp_l2_fail": 2.42,
+      "shexp_l2_pass": 2.4168,
+      "shexp_ratio": 1.0013,
+      "shexp_to_moe_fail": 0.7058,
+      "router_ent_delta": -0.0016,
+      "top_excess_out_ch": [
+        {
+          "ch": 1956,
+          "fail_rate": 0.0238,
+          "pass_rate": 0.0082,
+          "excess": 0.0156,
+          "signed": 0.0238
+        },
+        {
+          "ch": 1563,
+          "fail_rate": 0.0248,
+          "pass_rate": 0.0132,
+          "excess": 0.0116,
+          "signed": -0.0246
+        },
+        {
+          "ch": 1949,
+          "fail_rate": 0.0116,
+          "pass_rate": 0.0,
+          "excess": 0.0116,
+          "signed": 0.0116
+        },
+        {
+          "ch": 761,
+          "fail_rate": 0.0098,
+          "pass_rate": 0.0,
+          "excess": 0.0098,
+          "signed": -0.0098
+        },
+        {
+          "ch": 1049,
+          "fail_rate": 0.0087,
+          "pass_rate": 0.0,
+          "excess": 0.0087,
+          "signed": 0.0087
+        },
+        {
+          "ch": 1788,
+          "fail_rate": 0.0071,
+          "pass_rate": 0.0,
+          "excess": 0.0071,
+          "signed": -0.0071
+        },
+        {
+          "ch": 230,
+          "fail_rate": 0.0137,
+          "pass_rate": 0.0083,
+          "excess": 0.0054,
+          "signed": 0.0137
+        },
+        {
+          "ch": 521,
+          "fail_rate": 0.0133,
+          "pass_rate": 0.0086,
+          "excess": 0.0047,
+          "signed": -0.0133
+        }
+      ]
+    },
+    {
+      "layer": 15,
+      "cos_fail_late": 0.65894,
+      "cos_pass_mean": 0.65709,
+      "cos_delta": 0.00186,
+      "shexp_l2_fail": 2.4741,
+      "shexp_l2_pass": 2.4762,
+      "shexp_ratio": 0.9991,
+      "shexp_to_moe_fail": 0.6343,
+      "router_ent_delta": -0.0016,
+      "top_excess_out_ch": [
+        {
+          "ch": 35,
+          "fail_rate": 0.0213,
+          "pass_rate": 0.0,
+          "excess": 0.0213,
+          "signed": 0.0135
+        },
+        {
+          "ch": 544,
+          "fail_rate": 0.0163,
+          "pass_rate": 0.0,
+          "excess": 0.0163,
+          "signed": -0.0033
+        },
+        {
+          "ch": 2038,
+          "fail_rate": 0.0156,
+          "pass_rate": 0.0,
+          "excess": 0.0156,
+          "signed": -0.004
+        },
+        {
+          "ch": 1788,
+          "fail_rate": 0.0154,
+          "pass_rate": 0.0,
+          "excess": 0.0154,
+          "signed": -0.0154
+        },
+        {
+          "ch": 230,
+          "fail_rate": 0.0145,
+          "pass_rate": 0.0,
+          "excess": 0.0145,
+          "signed": 0.0145
+        },
+        {
+          "ch": 1353,
+          "fail_rate": 0.0349,
+          "pass_rate": 0.022,
+          "excess": 0.0129,
+          "signed": -0.0349
+        },
+        {
+          "ch": 386,
+          "fail_rate": 0.0369,
+          "pass_rate": 0.0255,
+          "excess": 0.0113,
+          "signed": -0.0179
+        },
+        {
+          "ch": 571,
+          "fail_rate": 0.0548,
+          "pass_rate": 0.0468,
+          "excess": 0.008,
+          "signed": -0.0142
+        }
+      ]
+    },
+    {
+      "layer": 16,
+      "cos_fail_late": 0.69326,
+      "cos_pass_mean": 0.69735,
+      "cos_delta": -0.00409,
+      "shexp_l2_fail": 3.5359,
+      "shexp_l2_pass": 3.5949,
+      "shexp_ratio": 0.9836,
+      "shexp_to_moe_fail": 0.7799,
+      "router_ent_delta": -0.0015,
+      "top_excess_out_ch": [
+        {
+          "ch": 1754,
+          "fail_rate": 0.2382,
+          "pass_rate": 0.1905,
+          "excess": 0.0477,
+          "signed": -0.2303
+        },
+        {
+          "ch": 1442,
+          "fail_rate": 0.074,
+          "pass_rate": 0.029,
+          "excess": 0.045,
+          "signed": 0.074
+        },
+        {
+          "ch": 797,
+          "fail_rate": 0.0376,
+          "pass_rate": 0.0211,
+          "excess": 0.0164,
+          "signed": -0.024
+        },
+        {
+          "ch": 1208,
+          "fail_rate": 0.0146,
+          "pass_rate": 0.0,
+          "excess": 0.0146,
+          "signed": 0.0146
+        },
+        {
+          "ch": 1788,
+          "fail_rate": 0.0367,
+          "pass_rate": 0.0231,
+          "excess": 0.0136,
+          "signed": -0.0367
+        },
+        {
+          "ch": 1949,
+          "fail_rate": 0.0478,
+          "pass_rate": 0.0367,
+          "excess": 0.0112,
+          "signed": 0.0478
+        },
+        {
+          "ch": 319,
+          "fail_rate": 0.0327,
+          "pass_rate": 0.0216,
+          "excess": 0.0112,
+          "signed": -0.0327
+        },
+        {
+          "ch": 1665,
+          "fail_rate": 0.0277,
+          "pass_rate": 0.0186,
+          "excess": 0.0091,
+          "signed": 0.0277
+        }
+      ]
+    },
+    {
+      "layer": 17,
+      "cos_fail_late": 0.84478,
+      "cos_pass_mean": 0.83899,
+      "cos_delta": 0.00579,
+      "shexp_l2_fail": 13.9213,
+      "shexp_l2_pass": 13.6212,
+      "shexp_ratio": 1.022,
+      "shexp_to_moe_fail": 2.2738,
+      "router_ent_delta": -0.0016,
+      "top_excess_out_ch": [
+        {
+          "ch": 246,
+          "fail_rate": 0.7316,
+          "pass_rate": 0.5321,
+          "excess": 0.1995,
+          "signed": 0.7316
+        },
+        {
+          "ch": 1674,
+          "fail_rate": 0.386,
+          "pass_rate": 0.2893,
+          "excess": 0.0967,
+          "signed": -0.386
+        },
+        {
+          "ch": 182,
+          "fail_rate": 0.2754,
+          "pass_rate": 0.1903,
+          "excess": 0.0851,
+          "signed": -0.2754
+        },
+        {
+          "ch": 1353,
+          "fail_rate": 0.167,
+          "pass_rate": 0.1241,
+          "excess": 0.043,
+          "signed": -0.167
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 4.3166,
+          "pass_rate": 4.2737,
+          "excess": 0.0429,
+          "signed": -4.3166
+        },
+        {
+          "ch": 1754,
+          "fail_rate": 1.4851,
+          "pass_rate": 1.4755,
+          "excess": 0.0097,
+          "signed": -1.4851
+        },
+        {
+          "ch": 1438,
+          "fail_rate": 0.0148,
+          "pass_rate": 0.0092,
+          "excess": 0.0056,
+          "signed": 0.0148
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.0226,
+          "pass_rate": 0.0189,
+          "excess": 0.0037,
+          "signed": 0.0226
+        }
+      ]
+    },
+    {
+      "layer": 18,
+      "cos_fail_late": 0.74564,
+      "cos_pass_mean": 0.74938,
+      "cos_delta": -0.00374,
+      "shexp_l2_fail": 6.5258,
+      "shexp_l2_pass": 6.7837,
+      "shexp_ratio": 0.962,
+      "shexp_to_moe_fail": 0.9768,
+      "router_ent_delta": -0.0004,
+      "top_excess_out_ch": [
+        {
+          "ch": 1462,
+          "fail_rate": 0.1728,
+          "pass_rate": 0.1034,
+          "excess": 0.0694,
+          "signed": 0.1728
+        },
+        {
+          "ch": 1695,
+          "fail_rate": 0.1214,
+          "pass_rate": 0.0852,
+          "excess": 0.0362,
+          "signed": 0.1214
+        },
+        {
+          "ch": 1087,
+          "fail_rate": 0.1541,
+          "pass_rate": 0.1265,
+          "excess": 0.0276,
+          "signed": 0.1541
+        },
+        {
+          "ch": 225,
+          "fail_rate": 0.4177,
+          "pass_rate": 0.395,
+          "excess": 0.0227,
+          "signed": 0.4177
+        },
+        {
+          "ch": 1665,
+          "fail_rate": 0.0115,
+          "pass_rate": 0.0,
+          "excess": 0.0115,
+          "signed": 0.0115
+        },
+        {
+          "ch": 1159,
+          "fail_rate": 0.0333,
+          "pass_rate": 0.0225,
+          "excess": 0.0108,
+          "signed": 0.0333
+        },
+        {
+          "ch": 1949,
+          "fail_rate": 0.0107,
+          "pass_rate": 0.0,
+          "excess": 0.0107,
+          "signed": 0.0107
+        },
+        {
+          "ch": 1478,
+          "fail_rate": 0.006,
+          "pass_rate": 0.0,
+          "excess": 0.006,
+          "signed": -0.006
+        }
+      ]
+    },
+    {
+      "layer": 19,
+      "cos_fail_late": 0.71544,
+      "cos_pass_mean": 0.72736,
+      "cos_delta": -0.01191,
+      "shexp_l2_fail": 6.7705,
+      "shexp_l2_pass": 6.8492,
+      "shexp_ratio": 0.9885,
+      "shexp_to_moe_fail": 0.9185,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 1695,
+          "fail_rate": 0.1101,
+          "pass_rate": 0.0684,
+          "excess": 0.0417,
+          "signed": 0.1101
+        },
+        {
+          "ch": 1087,
+          "fail_rate": 0.0713,
+          "pass_rate": 0.0354,
+          "excess": 0.0359,
+          "signed": 0.0713
+        },
+        {
+          "ch": 962,
+          "fail_rate": 0.0286,
+          "pass_rate": 0.0,
+          "excess": 0.0286,
+          "signed": -0.0286
+        },
+        {
+          "ch": 1662,
+          "fail_rate": 0.0278,
+          "pass_rate": 0.0,
+          "excess": 0.0278,
+          "signed": -0.0278
+        },
+        {
+          "ch": 939,
+          "fail_rate": 0.0562,
+          "pass_rate": 0.0326,
+          "excess": 0.0236,
+          "signed": -0.0535
+        },
+        {
+          "ch": 623,
+          "fail_rate": 0.0212,
+          "pass_rate": 0.0,
+          "excess": 0.0212,
+          "signed": -0.0107
+        },
+        {
+          "ch": 1754,
+          "fail_rate": 0.0558,
+          "pass_rate": 0.041,
+          "excess": 0.0147,
+          "signed": -0.0516
+        },
+        {
+          "ch": 1582,
+          "fail_rate": 0.036,
+          "pass_rate": 0.0234,
+          "excess": 0.0125,
+          "signed": -0.036
+        }
+      ]
+    },
+    {
+      "layer": 20,
+      "cos_fail_late": 0.77697,
+      "cos_pass_mean": 0.78058,
+      "cos_delta": -0.00361,
+      "shexp_l2_fail": 13.7508,
+      "shexp_l2_pass": 14.2011,
+      "shexp_ratio": 0.9683,
+      "shexp_to_moe_fail": 1.5484,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 548,
+          "fail_rate": 0.2542,
+          "pass_rate": 0.1484,
+          "excess": 0.1058,
+          "signed": 0.2542
+        },
+        {
+          "ch": 1994,
+          "fail_rate": 0.101,
+          "pass_rate": 0.0282,
+          "excess": 0.0728,
+          "signed": -0.101
+        },
+        {
+          "ch": 1462,
+          "fail_rate": 0.052,
+          "pass_rate": 0.0034,
+          "excess": 0.0486,
+          "signed": -0.052
+        },
+        {
+          "ch": 355,
+          "fail_rate": 0.1095,
+          "pass_rate": 0.0677,
+          "excess": 0.0417,
+          "signed": -0.1095
+        },
+        {
+          "ch": 1401,
+          "fail_rate": 0.1117,
+          "pass_rate": 0.0932,
+          "excess": 0.0185,
+          "signed": -0.1117
+        },
+        {
+          "ch": 352,
+          "fail_rate": 0.011,
+          "pass_rate": 0.0022,
+          "excess": 0.0089,
+          "signed": -0.011
+        },
+        {
+          "ch": 1498,
+          "fail_rate": 0.024,
+          "pass_rate": 0.0152,
+          "excess": 0.0088,
+          "signed": 0.024
+        },
+        {
+          "ch": 1503,
+          "fail_rate": 0.017,
+          "pass_rate": 0.0087,
+          "excess": 0.0084,
+          "signed": 0.017
+        }
+      ],
+      "f16_col_max_over_mean": 2.086,
+      "f16_top_norm_cols": [
+        498,
+        246,
+        106,
+        492,
+        53,
+        172,
+        248,
+        100,
+        205,
+        504,
+        459,
+        223
+      ],
+      "f16_top_diag_cols": [
+        505,
+        85,
+        64,
+        504,
+        77,
+        246,
+        199,
+        498,
+        205,
+        47,
+        264,
+        134
+      ],
+      "f16_top_diag_scores": [
+        0.1451,
+        0.133,
+        0.1185,
+        0.1129,
+        0.1103,
+        0.0975,
+        0.0912,
+        0.0907,
+        0.0869,
+        0.0802,
+        0.0754,
+        0.0732
+      ]
+    },
+    {
+      "layer": 21,
+      "cos_fail_late": 0.72727,
+      "cos_pass_mean": 0.72375,
+      "cos_delta": 0.00352,
+      "shexp_l2_fail": 8.4873,
+      "shexp_l2_pass": 8.9284,
+      "shexp_ratio": 0.9506,
+      "shexp_to_moe_fail": 1.0418,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 2009,
+          "fail_rate": 0.2369,
+          "pass_rate": 0.1813,
+          "excess": 0.0556,
+          "signed": -0.2369
+        },
+        {
+          "ch": 187,
+          "fail_rate": 0.0582,
+          "pass_rate": 0.0299,
+          "excess": 0.0283,
+          "signed": -0.0582
+        },
+        {
+          "ch": 556,
+          "fail_rate": 0.0221,
+          "pass_rate": 0.0,
+          "excess": 0.0221,
+          "signed": -0.0145
+        },
+        {
+          "ch": 1274,
+          "fail_rate": 0.0318,
+          "pass_rate": 0.0144,
+          "excess": 0.0174,
+          "signed": -0.0318
+        },
+        {
+          "ch": 641,
+          "fail_rate": 0.0514,
+          "pass_rate": 0.0346,
+          "excess": 0.0168,
+          "signed": 0.0514
+        },
+        {
+          "ch": 797,
+          "fail_rate": 0.0479,
+          "pass_rate": 0.033,
+          "excess": 0.0149,
+          "signed": 0.0444
+        },
+        {
+          "ch": 512,
+          "fail_rate": 0.0147,
+          "pass_rate": 0.0,
+          "excess": 0.0147,
+          "signed": 0.0147
+        },
+        {
+          "ch": 1476,
+          "fail_rate": 0.0284,
+          "pass_rate": 0.0144,
+          "excess": 0.0141,
+          "signed": -0.0284
+        }
+      ],
+      "f16_col_max_over_mean": 2.054,
+      "f16_top_norm_cols": [
+        132,
+        325,
+        494,
+        163,
+        170,
+        171,
+        452,
+        324,
+        106,
+        139,
+        102,
+        213
+      ],
+      "f16_top_diag_cols": [
+        63,
+        485,
+        177,
+        345,
+        284,
+        336,
+        139,
+        218,
+        328,
+        258,
+        213,
+        405
+      ],
+      "f16_top_diag_scores": [
+        0.0945,
+        0.0782,
+        0.0711,
+        0.0652,
+        0.0607,
+        0.0599,
+        0.0587,
+        0.0587,
+        0.0557,
+        0.054,
+        0.053,
+        0.0514
+      ]
+    },
+    {
+      "layer": 22,
+      "cos_fail_late": 0.6796,
+      "cos_pass_mean": 0.68073,
+      "cos_delta": -0.00113,
+      "shexp_l2_fail": 6.956,
+      "shexp_l2_pass": 7.0442,
+      "shexp_ratio": 0.9875,
+      "shexp_to_moe_fail": 0.7975,
+      "router_ent_delta": -0.0005,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 1.6289,
+          "pass_rate": 1.1724,
+          "excess": 0.4565,
+          "signed": 1.1946
+        },
+        {
+          "ch": 1994,
+          "fail_rate": 0.2047,
+          "pass_rate": 0.1383,
+          "excess": 0.0665,
+          "signed": -0.2047
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 2.012,
+          "pass_rate": 1.9528,
+          "excess": 0.0592,
+          "signed": 0.3693
+        },
+        {
+          "ch": 623,
+          "fail_rate": 0.0576,
+          "pass_rate": 0.0121,
+          "excess": 0.0455,
+          "signed": -0.0576
+        },
+        {
+          "ch": 1533,
+          "fail_rate": 0.5634,
+          "pass_rate": 0.5235,
+          "excess": 0.0399,
+          "signed": 0.5634
+        },
+        {
+          "ch": 1462,
+          "fail_rate": 0.0786,
+          "pass_rate": 0.0391,
+          "excess": 0.0395,
+          "signed": 0.0726
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.1192,
+          "pass_rate": 0.0847,
+          "excess": 0.0345,
+          "signed": -0.0711
+        },
+        {
+          "ch": 1150,
+          "fail_rate": 0.0908,
+          "pass_rate": 0.0708,
+          "excess": 0.02,
+          "signed": 0.0908
+        }
+      ],
+      "f16_col_max_over_mean": 2.052,
+      "f16_top_norm_cols": [
+        370,
+        0,
+        17,
+        494,
+        230,
+        465,
+        196,
+        67,
+        250,
+        431,
+        140,
+        193
+      ],
+      "f16_top_diag_cols": [
+        389,
+        399,
+        365,
+        293,
+        436,
+        442,
+        298,
+        205,
+        364,
+        277,
+        507,
+        114
+      ],
+      "f16_top_diag_scores": [
+        0.3786,
+        0.1912,
+        0.127,
+        0.1019,
+        0.1001,
+        0.0992,
+        0.0966,
+        0.0951,
+        0.0925,
+        0.0895,
+        0.0869,
+        0.0808
+      ]
+    },
+    {
+      "layer": 23,
+      "cos_fail_late": 0.68916,
+      "cos_pass_mean": 0.68707,
+      "cos_delta": 0.00208,
+      "shexp_l2_fail": 8.8929,
+      "shexp_l2_pass": 8.8683,
+      "shexp_ratio": 1.0028,
+      "shexp_to_moe_fail": 0.8987,
+      "router_ent_delta": -0.0005,
+      "top_excess_out_ch": [
+        {
+          "ch": 345,
+          "fail_rate": 2.1737,
+          "pass_rate": 1.4146,
+          "excess": 0.7591,
+          "signed": 2.138
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 3.1328,
+          "pass_rate": 2.4583,
+          "excess": 0.6745,
+          "signed": 2.2906
+        },
+        {
+          "ch": 1150,
+          "fail_rate": 0.667,
+          "pass_rate": 0.4194,
+          "excess": 0.2475,
+          "signed": 0.667
+        },
+        {
+          "ch": 1533,
+          "fail_rate": 0.5419,
+          "pass_rate": 0.3909,
+          "excess": 0.151,
+          "signed": 0.5419
+        },
+        {
+          "ch": 246,
+          "fail_rate": 0.3212,
+          "pass_rate": 0.196,
+          "excess": 0.1252,
+          "signed": 0.3212
+        },
+        {
+          "ch": 2009,
+          "fail_rate": 0.2899,
+          "pass_rate": 0.1996,
+          "excess": 0.0902,
+          "signed": -0.2899
+        },
+        {
+          "ch": 1716,
+          "fail_rate": 0.2328,
+          "pass_rate": 0.208,
+          "excess": 0.0248,
+          "signed": -0.2328
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.0204,
+          "pass_rate": 0.0066,
+          "excess": 0.0138,
+          "signed": 0.0204
+        }
+      ],
+      "f16_col_max_over_mean": 2.191,
+      "f16_top_norm_cols": [
+        208,
+        180,
+        279,
+        154,
+        240,
+        194,
+        423,
+        304,
+        326,
+        204,
+        115,
+        7
+      ],
+      "f16_top_diag_cols": [
+        220,
+        322,
+        396,
+        321,
+        33,
+        76,
+        233,
+        247,
+        77,
+        124,
+        374,
+        142
+      ],
+      "f16_top_diag_scores": [
+        0.4614,
+        0.4398,
+        0.2414,
+        0.1963,
+        0.1772,
+        0.1714,
+        0.1467,
+        0.1318,
+        0.1314,
+        0.1291,
+        0.1251,
+        0.1234
+      ]
+    },
+    {
+      "layer": 24,
+      "cos_fail_late": 0.70978,
+      "cos_pass_mean": 0.70876,
+      "cos_delta": 0.00102,
+      "shexp_l2_fail": 12.394,
+      "shexp_l2_pass": 12.2266,
+      "shexp_ratio": 1.0137,
+      "shexp_to_moe_fail": 1.4814,
+      "router_ent_delta": -0.0003,
+      "top_excess_out_ch": [
+        {
+          "ch": 1729,
+          "fail_rate": 5.0771,
+          "pass_rate": 3.7675,
+          "excess": 1.3096,
+          "signed": 4.4884
+        },
+        {
+          "ch": 345,
+          "fail_rate": 2.2993,
+          "pass_rate": 1.5375,
+          "excess": 0.7617,
+          "signed": 2.2916
+        },
+        {
+          "ch": 1150,
+          "fail_rate": 0.1087,
+          "pass_rate": 0.0461,
+          "excess": 0.0625,
+          "signed": 0.1087
+        },
+        {
+          "ch": 1650,
+          "fail_rate": 0.0879,
+          "pass_rate": 0.065,
+          "excess": 0.0229,
+          "signed": 0.0879
+        },
+        {
+          "ch": 1342,
+          "fail_rate": 0.0484,
+          "pass_rate": 0.0268,
+          "excess": 0.0216,
+          "signed": 0.0484
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.0276,
+          "pass_rate": 0.008,
+          "excess": 0.0196,
+          "signed": 0.0276
+        },
+        {
+          "ch": 997,
+          "fail_rate": 0.1183,
+          "pass_rate": 0.1091,
+          "excess": 0.0092,
+          "signed": 0.1183
+        },
+        {
+          "ch": 1043,
+          "fail_rate": 0.0014,
+          "pass_rate": 0.0,
+          "excess": 0.0014,
+          "signed": -0.0014
+        }
+      ],
+      "f16_col_max_over_mean": 2.37,
+      "f16_top_norm_cols": [
+        28,
+        505,
+        301,
+        454,
+        287,
+        215,
+        486,
+        135,
+        323,
+        272,
+        8,
+        441
+      ],
+      "f16_top_diag_cols": [
+        76,
+        508,
+        416,
+        274,
+        234,
+        106,
+        128,
+        268,
+        122,
+        460,
+        302,
+        267
+      ],
+      "f16_top_diag_scores": [
+        0.5297,
+        0.2153,
+        0.191,
+        0.1825,
+        0.1778,
+        0.1041,
+        0.1029,
+        0.1025,
+        0.0961,
+        0.0952,
+        0.0831,
+        0.0808
+      ]
+    },
+    {
+      "layer": 25,
+      "cos_fail_late": 0.85291,
+      "cos_pass_mean": 0.84187,
+      "cos_delta": 0.01104,
+      "shexp_l2_fail": 43.4605,
+      "shexp_l2_pass": 42.8171,
+      "shexp_ratio": 1.015,
+      "shexp_to_moe_fail": 3.1671,
+      "router_ent_delta": -0.0004,
+      "top_excess_out_ch": [
+        {
+          "ch": 1962,
+          "fail_rate": 2.5678,
+          "pass_rate": 1.555,
+          "excess": 1.0127,
+          "signed": -2.5678
+        },
+        {
+          "ch": 305,
+          "fail_rate": 33.3764,
+          "pass_rate": 32.3885,
+          "excess": 0.9879,
+          "signed": -33.3764
+        },
+        {
+          "ch": 1695,
+          "fail_rate": 2.1475,
+          "pass_rate": 1.2001,
+          "excess": 0.9474,
+          "signed": 2.1475
+        },
+        {
+          "ch": 1915,
+          "fail_rate": 6.6627,
+          "pass_rate": 6.1397,
+          "excess": 0.5229,
+          "signed": -6.6627
+        },
+        {
+          "ch": 345,
+          "fail_rate": 0.0419,
+          "pass_rate": 0.0,
+          "excess": 0.0419,
+          "signed": 0.0419
+        },
+        {
+          "ch": 1994,
+          "fail_rate": 0.0274,
+          "pass_rate": 0.0092,
+          "excess": 0.0182,
+          "signed": -0.0274
+        },
+        {
+          "ch": 1439,
+          "fail_rate": 0.0179,
+          "pass_rate": 0.0051,
+          "excess": 0.0128,
+          "signed": 0.0179
+        },
+        {
+          "ch": 795,
+          "fail_rate": 0.0073,
+          "pass_rate": 0.0043,
+          "excess": 0.003,
+          "signed": 0.0073
+        }
+      ],
+      "f16_col_max_over_mean": 2.796,
+      "f16_top_norm_cols": [
+        468,
+        18,
+        336,
+        315,
+        60,
+        428,
+        8,
+        37,
+        79,
+        466,
+        469,
+        417
+      ],
+      "f16_top_diag_cols": [
+        59,
+        466,
+        315,
+        228,
+        18,
+        60,
+        428,
+        202,
+        322,
+        0,
+        51,
+        164
+      ],
+      "f16_top_diag_scores": [
+        0.5125,
+        0.3657,
+        0.3562,
+        0.2876,
+        0.2794,
+        0.2772,
+        0.2702,
+        0.2375,
+        0.2298,
+        0.2061,
+        0.2042,
+        0.2038
+      ]
+    },
+    {
+      "layer": 26,
+      "cos_fail_late": 0.82128,
+      "cos_pass_mean": 0.80903,
+      "cos_delta": 0.01225,
+      "shexp_l2_fail": 32.6051,
+      "shexp_l2_pass": 33.5875,
+      "shexp_ratio": 0.9708,
+      "shexp_to_moe_fail": 2.5972,
+      "router_ent_delta": -0.0004,
+      "top_excess_out_ch": [
+        {
+          "ch": 1729,
+          "fail_rate": 10.2531,
+          "pass_rate": 9.6289,
+          "excess": 0.6242,
+          "signed": -10.1546
+        },
+        {
+          "ch": 1442,
+          "fail_rate": 5.133,
+          "pass_rate": 4.8938,
+          "excess": 0.2392,
+          "signed": -5.133
+        },
+        {
+          "ch": 345,
+          "fail_rate": 6.8413,
+          "pass_rate": 6.7363,
+          "excess": 0.1051,
+          "signed": -6.6207
+        },
+        {
+          "ch": 1597,
+          "fail_rate": 0.0314,
+          "pass_rate": 0.0294,
+          "excess": 0.002,
+          "signed": -0.0314
+        },
+        {
+          "ch": 1533,
+          "fail_rate": 0.0318,
+          "pass_rate": 0.0325,
+          "excess": -0.0007,
+          "signed": -0.0318
+        },
+        {
+          "ch": 1401,
+          "fail_rate": 0.1284,
+          "pass_rate": 0.1832,
+          "excess": -0.0547,
+          "signed": -0.1284
+        },
+        {
+          "ch": 623,
+          "fail_rate": 10.2011,
+          "pass_rate": 10.278,
+          "excess": -0.0769,
+          "signed": 10.2011
+        },
+        {
+          "ch": 231,
+          "fail_rate": 0.0408,
+          "pass_rate": 0.1692,
+          "excess": -0.1284,
+          "signed": 0.0408
+        }
+      ],
+      "f16_col_max_over_mean": 2.416,
+      "f16_top_norm_cols": [
+        174,
+        191,
+        236,
+        69,
+        293,
+        24,
+        312,
+        445,
+        237,
+        257,
+        34,
+        299
+      ],
+      "f16_top_diag_cols": [
+        489,
+        200,
+        42,
+        164,
+        289,
+        237,
+        377,
+        249,
+        30,
+        264,
+        441,
+        174
+      ],
+      "f16_top_diag_scores": [
+        0.3454,
+        0.2888,
+        0.2769,
+        0.1985,
+        0.1604,
+        0.1508,
+        0.1172,
+        0.1115,
+        0.1091,
+        0.1052,
+        0.0973,
+        0.0972
+      ]
+    },
+    {
+      "layer": 27,
+      "cos_fail_late": 0.51081,
+      "cos_pass_mean": 0.46558,
+      "cos_delta": 0.04523,
+      "shexp_l2_fail": 70.2947,
+      "shexp_l2_pass": 65.9412,
+      "shexp_ratio": 1.066,
+      "shexp_to_moe_fail": 3.8242,
+      "router_ent_delta": 0.0,
+      "top_excess_out_ch": [
+        {
+          "ch": 1442,
+          "fail_rate": 19.4785,
+          "pass_rate": 13.7022,
+          "excess": 5.7763,
+          "signed": 19.465
+        },
+        {
+          "ch": 1959,
+          "fail_rate": 9.2361,
+          "pass_rate": 6.8955,
+          "excess": 2.3407,
+          "signed": 7.1282
+        },
+        {
+          "ch": 1729,
+          "fail_rate": 23.6974,
+          "pass_rate": 21.4675,
+          "excess": 2.2299,
+          "signed": 18.9198
+        },
+        {
+          "ch": 1982,
+          "fail_rate": 1.6209,
+          "pass_rate": 0.8861,
+          "excess": 0.7348,
+          "signed": 1.6209
+        },
+        {
+          "ch": 345,
+          "fail_rate": 5.3011,
+          "pass_rate": 4.5866,
+          "excess": 0.7145,
+          "signed": 4.9586
+        },
+        {
+          "ch": 305,
+          "fail_rate": 13.133,
+          "pass_rate": 12.4322,
+          "excess": 0.7008,
+          "signed": 13.133
+        },
+        {
+          "ch": 499,
+          "fail_rate": 8.8389,
+          "pass_rate": 8.6725,
+          "excess": 0.1664,
+          "signed": 8.8389
+        },
+        {
+          "ch": 858,
+          "fail_rate": 0.9585,
+          "pass_rate": 0.8141,
+          "excess": 0.1443,
+          "signed": 0.0488
+        }
+      ],
+      "f16_col_max_over_mean": 2.233,
+      "f16_top_norm_cols": [
+        446,
+        343,
+        154,
+        246,
+        256,
+        135,
+        428,
+        315,
+        24,
+        323,
+        439,
+        2
+      ],
+      "f16_top_diag_cols": [
+        253,
+        249,
+        407,
+        300,
+        483,
+        399,
+        488,
+        23,
+        348,
+        151,
+        191,
+        155
+      ],
+      "f16_top_diag_scores": [
+        0.3855,
+        0.2636,
+        0.2206,
+        0.2197,
+        0.2154,
+        0.1752,
+        0.1734,
+        0.1508,
+        0.1502,
+        0.1461,
+        0.1415,
+        0.1402
+      ]
+    }
+  ]
+}

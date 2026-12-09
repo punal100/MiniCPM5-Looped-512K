@@ -1,0 +1,118 @@
+{
+  "seed": 42,
+  "commercial_only": false,
+  "gatekeeper_tasks_checked": 42,
+  "sources": [
+    {
+      "source": "TIGER-Lab/AceCode-87K",
+      "method": "rest_viewer",
+      "normalized": 693,
+      "clean_after_decontam": 692,
+      "dropped": {
+        "concept_blocklist": 1
+      },
+      "train_kept": 400,
+      "val_kept": 80
+    },
+    {
+      "source": "google-research-datasets/mbpp:sanitized",
+      "method": "rest_viewer",
+      "normalized": 170,
+      "clean_after_decontam": 170,
+      "dropped": {},
+      "train_kept": 140,
+      "val_kept": 30
+    },
+    {
+      "source": "open-r1/verifiable-coding-problems",
+      "method": "rest_viewer",
+      "normalized": 120,
+      "clean_after_decontam": 120,
+      "dropped": {},
+      "train_kept": 100,
+      "val_kept": 20
+    },
+    {
+      "source": "NousResearch/hermes-function-calling-v1",
+      "method": "rest_viewer",
+      "normalized": 31,
+      "clean_after_decontam": 31,
+      "dropped": {},
+      "train_kept": 31,
+      "val_kept": 0
+    },
+    {
+      "source": "open-r1/Big-Math-RL-Verified-Processed:level_3",
+      "method": "rest_viewer",
+      "normalized": 500,
+      "clean_after_decontam": 500,
+      "dropped": {},
+      "train_kept": 140,
+      "val_kept": 25
+    },
+    {
+      "source": "openai/gsm8k:main:train",
+      "method": "rest_viewer",
+      "normalized": 200,
+      "clean_after_decontam": 200,
+      "dropped": {},
+      "train_kept": 80,
+      "val_kept": 15
+    },
+    {
+      "source": "open-r1/DAPO-Math-17k-Processed:en",
+      "method": "rest_viewer",
+      "normalized": 250,
+      "clean_after_decontam": 250,
+      "dropped": {},
+      "train_kept": 60,
+      "val_kept": 15
+    },
+    {
+      "source": "rajpurkar/squad_v2:train",
+      "method": "rest_viewer",
+      "normalized": 200,
+      "clean_after_decontam": 200,
+      "dropped": {},
+      "train_kept": 140,
+      "val_kept": 30
+    },
+    {
+      "source": "allenai/coconot:original:train",
+      "method": "rest_viewer",
+      "normalized": 200,
+      "clean_after_decontam": 200,
+      "dropped": {},
+      "train_kept": 80,
+      "val_kept": 20
+    }
+  ],
+  "dropped_samples": [
+    {
+      "source": "TIGER-Lab/AceCode-87K",
+      "id": "acecode_bigcode_python_fns_29681",
+      "reason": "concept_blocklist:wildcard+matching",
+      "preview": "Given a list of file names and a pattern string, implement a function that returns a list of file names that m"
+    }
+  ],
+  "summary": {
+    "train_rows": 1171,
+    "val_rows": 235,
+    "total_mb": 1.871,
+    "train_categories": {
+      "code_stdio": 100,
+      "code_assert": 540,
+      "math": 280,
+      "abstention": 151,
+      "qa_grounded": 69,
+      "json_tool": 31
+    },
+    "val_categories": {
+      "abstention": 34,
+      "code_assert": 110,
+      "math": 55,
+      "qa_grounded": 16,
+      "code_stdio": 20
+    }
+  }
+}

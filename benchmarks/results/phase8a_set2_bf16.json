@@ -1,0 +1,121 @@
+{
+  "exp_id": "phase8a_set2_bf16",
+  "timestamp": "2026-12-05T05:57:47",
+  "suite": "full",
+  "model": "MiniCPM5-15B-A2.5B",
+  "notes": "Stage8A clean q4_looped + ovl_set2_shexp1_27_bf16.f16ovl",
+  "params": {
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "max_tokens": 1024,
+    "thinking": "auto"
+  },
+  "speed": {
+    "mean_pp_tok_s": 0.0,
+    "mean_tg_tok_s": 0.0,
+    "mean_ttft_ms": 0.0,
+    "total_wall_s": 0,
+    "mean_wall_s": 0.0,
+    "total_completion_tokens": 0,
+    "total_think_tokens_est": 0,
+    "mean_think_ratio": 0.0,
+    "draft_acceptance_rate": null
+  },
+  "repeat_curse_global": {
+    "mean_rep_4gram": 0.0,
+    "mean_rep_8gram": 0.0,
+    "cycle_rate": 0.0,
+    "non_termination_rate": 0.0
+  },
+  "quality": {
+    "math": {
+      "passed": 0,
+      "total": 1,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "code": {
+      "passed": 0,
+      "total": 5,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "hallucination": {
+      "passed": 0,
+      "total": 1,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "repeat_curse": {
+      "passed": 0,
+      "total": 1,
+      "accuracy": 0.0,
+      "wall_s": 0.0
+    },
+    "overall_passed": 0,
+    "overall_total": 8,
+    "overall_accuracy": 0.0
+  },
+  "hardware": {
+    "peak_mem_used_mb": 6767.8,
+    "peak_swap_used_mb": 379.8,
+    "max_temp_c": 54.9,
+    "nvme_read_mb": 3989.05,
+    "nvme_avg_read_mb_s": 1423.02,
+    "clocks": {
+      "gpu_mhz": 1020.0
+    }
+  },
+  "tasks": [
+    {
+      "id": "math_07",
+      "category": "math",
+      "passed": false,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "id": "code_01",
+      "category": "code",
+      "passed": false,
+      "error": "[Errno 104] Connection reset by peer"
+    },
+    {
+      "id": "code_03",
+      "category": "code",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "id": "code_04",
+      "category": "code",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "id": "code_07",
+      "category": "code",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "id": "code_08",
+      "category": "code",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "id": "hallu_09",
+      "category": "hallucination",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    {
+      "id": "rep_04",
+      "category": "repeat_curse",
+      "passed": false,
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  ]
+}
